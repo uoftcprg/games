@@ -1,0 +1,1932 @@
+{"decision_point": "8s9s", "actions": ["non", "carte"]}
+{"decision_point": "8s9h", "actions": ["non", "carte"]}
+{"decision_point": "8s9d", "actions": ["non", "carte"]}
+{"decision_point": "8s9c", "actions": ["non", "carte"]}
+{"decision_point": "8s8s", "actions": ["non", "carte"]}
+{"decision_point": "8h9s", "actions": ["non", "carte"]}
+{"decision_point": "8h9h", "actions": ["non", "carte"]}
+{"decision_point": "8h9d", "actions": ["non", "carte"]}
+{"decision_point": "8h9c", "actions": ["non", "carte"]}
+{"decision_point": "8h8s", "actions": ["non", "carte"]}
+{"decision_point": "8h8h", "actions": ["non", "carte"]}
+{"decision_point": "8d9s", "actions": ["non", "carte"]}
+{"decision_point": "8d9h", "actions": ["non", "carte"]}
+{"decision_point": "8d9d", "actions": ["non", "carte"]}
+{"decision_point": "8d9c", "actions": ["non", "carte"]}
+{"decision_point": "8d8s", "actions": ["non", "carte"]}
+{"decision_point": "8d8h", "actions": ["non", "carte"]}
+{"decision_point": "8d8d", "actions": ["non", "carte"]}
+{"decision_point": "8c9s", "actions": ["non", "carte"]}
+{"decision_point": "8c9h", "actions": ["non", "carte"]}
+{"decision_point": "8c9d", "actions": ["non", "carte"]}
+{"decision_point": "8c9c", "actions": ["non", "carte"]}
+{"decision_point": "8c8s", "actions": ["non", "carte"]}
+{"decision_point": "8c8h", "actions": ["non", "carte"]}
+{"decision_point": "8c8d", "actions": ["non", "carte"]}
+{"decision_point": "8c8c", "actions": ["non", "carte"]}
+{"decision_point": "7sKs", "actions": ["non", "carte"]}
+{"decision_point": "7sKh", "actions": ["non", "carte"]}
+{"decision_point": "7sKd", "actions": ["non", "carte"]}
+{"decision_point": "7sKc", "actions": ["non", "carte"]}
+{"decision_point": "7sQs", "actions": ["non", "carte"]}
+{"decision_point": "7sQh", "actions": ["non", "carte"]}
+{"decision_point": "7sQd", "actions": ["non", "carte"]}
+{"decision_point": "7sQc", "actions": ["non", "carte"]}
+{"decision_point": "7sJs", "actions": ["non", "carte"]}
+{"decision_point": "7sJh", "actions": ["non", "carte"]}
+{"decision_point": "7sJd", "actions": ["non", "carte"]}
+{"decision_point": "7sJc", "actions": ["non", "carte"]}
+{"decision_point": "7sTs", "actions": ["non", "carte"]}
+{"decision_point": "7sTh", "actions": ["non", "carte"]}
+{"decision_point": "7sTd", "actions": ["non", "carte"]}
+{"decision_point": "7sTc", "actions": ["non", "carte"]}
+{"decision_point": "7s9s", "actions": ["non", "carte"]}
+{"decision_point": "7s9h", "actions": ["non", "carte"]}
+{"decision_point": "7s9d", "actions": ["non", "carte"]}
+{"decision_point": "7s9c", "actions": ["non", "carte"]}
+{"decision_point": "7s8s", "actions": ["non", "carte"]}
+{"decision_point": "7s8h", "actions": ["non", "carte"]}
+{"decision_point": "7s8d", "actions": ["non", "carte"]}
+{"decision_point": "7s8c", "actions": ["non", "carte"]}
+{"decision_point": "7s7s", "actions": ["non", "carte"]}
+{"decision_point": "7hKs", "actions": ["non", "carte"]}
+{"decision_point": "7hKh", "actions": ["non", "carte"]}
+{"decision_point": "7hKd", "actions": ["non", "carte"]}
+{"decision_point": "7hKc", "actions": ["non", "carte"]}
+{"decision_point": "7hQs", "actions": ["non", "carte"]}
+{"decision_point": "7hQh", "actions": ["non", "carte"]}
+{"decision_point": "7hQd", "actions": ["non", "carte"]}
+{"decision_point": "7hQc", "actions": ["non", "carte"]}
+{"decision_point": "7hJs", "actions": ["non", "carte"]}
+{"decision_point": "7hJh", "actions": ["non", "carte"]}
+{"decision_point": "7hJd", "actions": ["non", "carte"]}
+{"decision_point": "7hJc", "actions": ["non", "carte"]}
+{"decision_point": "7hTs", "actions": ["non", "carte"]}
+{"decision_point": "7hTh", "actions": ["non", "carte"]}
+{"decision_point": "7hTd", "actions": ["non", "carte"]}
+{"decision_point": "7hTc", "actions": ["non", "carte"]}
+{"decision_point": "7h9s", "actions": ["non", "carte"]}
+{"decision_point": "7h9h", "actions": ["non", "carte"]}
+{"decision_point": "7h9d", "actions": ["non", "carte"]}
+{"decision_point": "7h9c", "actions": ["non", "carte"]}
+{"decision_point": "7h8s", "actions": ["non", "carte"]}
+{"decision_point": "7h8h", "actions": ["non", "carte"]}
+{"decision_point": "7h8d", "actions": ["non", "carte"]}
+{"decision_point": "7h8c", "actions": ["non", "carte"]}
+{"decision_point": "7h7s", "actions": ["non", "carte"]}
+{"decision_point": "7h7h", "actions": ["non", "carte"]}
+{"decision_point": "7dKs", "actions": ["non", "carte"]}
+{"decision_point": "7dKh", "actions": ["non", "carte"]}
+{"decision_point": "7dKd", "actions": ["non", "carte"]}
+{"decision_point": "7dKc", "actions": ["non", "carte"]}
+{"decision_point": "7dQs", "actions": ["non", "carte"]}
+{"decision_point": "7dQh", "actions": ["non", "carte"]}
+{"decision_point": "7dQd", "actions": ["non", "carte"]}
+{"decision_point": "7dQc", "actions": ["non", "carte"]}
+{"decision_point": "7dJs", "actions": ["non", "carte"]}
+{"decision_point": "7dJh", "actions": ["non", "carte"]}
+{"decision_point": "7dJd", "actions": ["non", "carte"]}
+{"decision_point": "7dJc", "actions": ["non", "carte"]}
+{"decision_point": "7dTs", "actions": ["non", "carte"]}
+{"decision_point": "7dTh", "actions": ["non", "carte"]}
+{"decision_point": "7dTd", "actions": ["non", "carte"]}
+{"decision_point": "7dTc", "actions": ["non", "carte"]}
+{"decision_point": "7d9s", "actions": ["non", "carte"]}
+{"decision_point": "7d9h", "actions": ["non", "carte"]}
+{"decision_point": "7d9d", "actions": ["non", "carte"]}
+{"decision_point": "7d9c", "actions": ["non", "carte"]}
+{"decision_point": "7d8s", "actions": ["non", "carte"]}
+{"decision_point": "7d8h", "actions": ["non", "carte"]}
+{"decision_point": "7d8d", "actions": ["non", "carte"]}
+{"decision_point": "7d8c", "actions": ["non", "carte"]}
+{"decision_point": "7d7s", "actions": ["non", "carte"]}
+{"decision_point": "7d7h", "actions": ["non", "carte"]}
+{"decision_point": "7d7d", "actions": ["non", "carte"]}
+{"decision_point": "7cKs", "actions": ["non", "carte"]}
+{"decision_point": "7cKh", "actions": ["non", "carte"]}
+{"decision_point": "7cKd", "actions": ["non", "carte"]}
+{"decision_point": "7cKc", "actions": ["non", "carte"]}
+{"decision_point": "7cQs", "actions": ["non", "carte"]}
+{"decision_point": "7cQh", "actions": ["non", "carte"]}
+{"decision_point": "7cQd", "actions": ["non", "carte"]}
+{"decision_point": "7cQc", "actions": ["non", "carte"]}
+{"decision_point": "7cJs", "actions": ["non", "carte"]}
+{"decision_point": "7cJh", "actions": ["non", "carte"]}
+{"decision_point": "7cJd", "actions": ["non", "carte"]}
+{"decision_point": "7cJc", "actions": ["non", "carte"]}
+{"decision_point": "7cTs", "actions": ["non", "carte"]}
+{"decision_point": "7cTh", "actions": ["non", "carte"]}
+{"decision_point": "7cTd", "actions": ["non", "carte"]}
+{"decision_point": "7cTc", "actions": ["non", "carte"]}
+{"decision_point": "7c9s", "actions": ["non", "carte"]}
+{"decision_point": "7c9h", "actions": ["non", "carte"]}
+{"decision_point": "7c9d", "actions": ["non", "carte"]}
+{"decision_point": "7c9c", "actions": ["non", "carte"]}
+{"decision_point": "7c8s", "actions": ["non", "carte"]}
+{"decision_point": "7c8h", "actions": ["non", "carte"]}
+{"decision_point": "7c8d", "actions": ["non", "carte"]}
+{"decision_point": "7c8c", "actions": ["non", "carte"]}
+{"decision_point": "7c7s", "actions": ["non", "carte"]}
+{"decision_point": "7c7h", "actions": ["non", "carte"]}
+{"decision_point": "7c7d", "actions": ["non", "carte"]}
+{"decision_point": "7c7c", "actions": ["non", "carte"]}
+{"decision_point": "6sKs", "actions": ["non", "carte"]}
+{"decision_point": "6sKh", "actions": ["non", "carte"]}
+{"decision_point": "6sKd", "actions": ["non", "carte"]}
+{"decision_point": "6sKc", "actions": ["non", "carte"]}
+{"decision_point": "6sQs", "actions": ["non", "carte"]}
+{"decision_point": "6sQh", "actions": ["non", "carte"]}
+{"decision_point": "6sQd", "actions": ["non", "carte"]}
+{"decision_point": "6sQc", "actions": ["non", "carte"]}
+{"decision_point": "6sJs", "actions": ["non", "carte"]}
+{"decision_point": "6sJh", "actions": ["non", "carte"]}
+{"decision_point": "6sJd", "actions": ["non", "carte"]}
+{"decision_point": "6sJc", "actions": ["non", "carte"]}
+{"decision_point": "6sTs", "actions": ["non", "carte"]}
+{"decision_point": "6sTh", "actions": ["non", "carte"]}
+{"decision_point": "6sTd", "actions": ["non", "carte"]}
+{"decision_point": "6sTc", "actions": ["non", "carte"]}
+{"decision_point": "6s9s", "actions": ["non", "carte"]}
+{"decision_point": "6s9h", "actions": ["non", "carte"]}
+{"decision_point": "6s9d", "actions": ["non", "carte"]}
+{"decision_point": "6s9c", "actions": ["non", "carte"]}
+{"decision_point": "6s8s", "actions": ["non", "carte"]}
+{"decision_point": "6s8h", "actions": ["non", "carte"]}
+{"decision_point": "6s8d", "actions": ["non", "carte"]}
+{"decision_point": "6s8c", "actions": ["non", "carte"]}
+{"decision_point": "6s7s", "actions": ["non", "carte"]}
+{"decision_point": "6s7h", "actions": ["non", "carte"]}
+{"decision_point": "6s7d", "actions": ["non", "carte"]}
+{"decision_point": "6s7c", "actions": ["non", "carte"]}
+{"decision_point": "6s6s", "actions": ["non", "carte"]}
+{"decision_point": "6hKs", "actions": ["non", "carte"]}
+{"decision_point": "6hKh", "actions": ["non", "carte"]}
+{"decision_point": "6hKd", "actions": ["non", "carte"]}
+{"decision_point": "6hKc", "actions": ["non", "carte"]}
+{"decision_point": "6hQs", "actions": ["non", "carte"]}
+{"decision_point": "6hQh", "actions": ["non", "carte"]}
+{"decision_point": "6hQd", "actions": ["non", "carte"]}
+{"decision_point": "6hQc", "actions": ["non", "carte"]}
+{"decision_point": "6hJs", "actions": ["non", "carte"]}
+{"decision_point": "6hJh", "actions": ["non", "carte"]}
+{"decision_point": "6hJd", "actions": ["non", "carte"]}
+{"decision_point": "6hJc", "actions": ["non", "carte"]}
+{"decision_point": "6hTs", "actions": ["non", "carte"]}
+{"decision_point": "6hTh", "actions": ["non", "carte"]}
+{"decision_point": "6hTd", "actions": ["non", "carte"]}
+{"decision_point": "6hTc", "actions": ["non", "carte"]}
+{"decision_point": "6h9s", "actions": ["non", "carte"]}
+{"decision_point": "6h9h", "actions": ["non", "carte"]}
+{"decision_point": "6h9d", "actions": ["non", "carte"]}
+{"decision_point": "6h9c", "actions": ["non", "carte"]}
+{"decision_point": "6h8s", "actions": ["non", "carte"]}
+{"decision_point": "6h8h", "actions": ["non", "carte"]}
+{"decision_point": "6h8d", "actions": ["non", "carte"]}
+{"decision_point": "6h8c", "actions": ["non", "carte"]}
+{"decision_point": "6h7s", "actions": ["non", "carte"]}
+{"decision_point": "6h7h", "actions": ["non", "carte"]}
+{"decision_point": "6h7d", "actions": ["non", "carte"]}
+{"decision_point": "6h7c", "actions": ["non", "carte"]}
+{"decision_point": "6h6s", "actions": ["non", "carte"]}
+{"decision_point": "6h6h", "actions": ["non", "carte"]}
+{"decision_point": "6dKs", "actions": ["non", "carte"]}
+{"decision_point": "6dKh", "actions": ["non", "carte"]}
+{"decision_point": "6dKd", "actions": ["non", "carte"]}
+{"decision_point": "6dKc", "actions": ["non", "carte"]}
+{"decision_point": "6dQs", "actions": ["non", "carte"]}
+{"decision_point": "6dQh", "actions": ["non", "carte"]}
+{"decision_point": "6dQd", "actions": ["non", "carte"]}
+{"decision_point": "6dQc", "actions": ["non", "carte"]}
+{"decision_point": "6dJs", "actions": ["non", "carte"]}
+{"decision_point": "6dJh", "actions": ["non", "carte"]}
+{"decision_point": "6dJd", "actions": ["non", "carte"]}
+{"decision_point": "6dJc", "actions": ["non", "carte"]}
+{"decision_point": "6dTs", "actions": ["non", "carte"]}
+{"decision_point": "6dTh", "actions": ["non", "carte"]}
+{"decision_point": "6dTd", "actions": ["non", "carte"]}
+{"decision_point": "6dTc", "actions": ["non", "carte"]}
+{"decision_point": "6d9s", "actions": ["non", "carte"]}
+{"decision_point": "6d9h", "actions": ["non", "carte"]}
+{"decision_point": "6d9d", "actions": ["non", "carte"]}
+{"decision_point": "6d9c", "actions": ["non", "carte"]}
+{"decision_point": "6d8s", "actions": ["non", "carte"]}
+{"decision_point": "6d8h", "actions": ["non", "carte"]}
+{"decision_point": "6d8d", "actions": ["non", "carte"]}
+{"decision_point": "6d8c", "actions": ["non", "carte"]}
+{"decision_point": "6d7s", "actions": ["non", "carte"]}
+{"decision_point": "6d7h", "actions": ["non", "carte"]}
+{"decision_point": "6d7d", "actions": ["non", "carte"]}
+{"decision_point": "6d7c", "actions": ["non", "carte"]}
+{"decision_point": "6d6s", "actions": ["non", "carte"]}
+{"decision_point": "6d6h", "actions": ["non", "carte"]}
+{"decision_point": "6d6d", "actions": ["non", "carte"]}
+{"decision_point": "6cKs", "actions": ["non", "carte"]}
+{"decision_point": "6cKh", "actions": ["non", "carte"]}
+{"decision_point": "6cKd", "actions": ["non", "carte"]}
+{"decision_point": "6cKc", "actions": ["non", "carte"]}
+{"decision_point": "6cQs", "actions": ["non", "carte"]}
+{"decision_point": "6cQh", "actions": ["non", "carte"]}
+{"decision_point": "6cQd", "actions": ["non", "carte"]}
+{"decision_point": "6cQc", "actions": ["non", "carte"]}
+{"decision_point": "6cJs", "actions": ["non", "carte"]}
+{"decision_point": "6cJh", "actions": ["non", "carte"]}
+{"decision_point": "6cJd", "actions": ["non", "carte"]}
+{"decision_point": "6cJc", "actions": ["non", "carte"]}
+{"decision_point": "6cTs", "actions": ["non", "carte"]}
+{"decision_point": "6cTh", "actions": ["non", "carte"]}
+{"decision_point": "6cTd", "actions": ["non", "carte"]}
+{"decision_point": "6cTc", "actions": ["non", "carte"]}
+{"decision_point": "6c9s", "actions": ["non", "carte"]}
+{"decision_point": "6c9h", "actions": ["non", "carte"]}
+{"decision_point": "6c9d", "actions": ["non", "carte"]}
+{"decision_point": "6c9c", "actions": ["non", "carte"]}
+{"decision_point": "6c8s", "actions": ["non", "carte"]}
+{"decision_point": "6c8h", "actions": ["non", "carte"]}
+{"decision_point": "6c8d", "actions": ["non", "carte"]}
+{"decision_point": "6c8c", "actions": ["non", "carte"]}
+{"decision_point": "6c7s", "actions": ["non", "carte"]}
+{"decision_point": "6c7h", "actions": ["non", "carte"]}
+{"decision_point": "6c7d", "actions": ["non", "carte"]}
+{"decision_point": "6c7c", "actions": ["non", "carte"]}
+{"decision_point": "6c6s", "actions": ["non", "carte"]}
+{"decision_point": "6c6h", "actions": ["non", "carte"]}
+{"decision_point": "6c6d", "actions": ["non", "carte"]}
+{"decision_point": "6c6c", "actions": ["non", "carte"]}
+{"decision_point": "5sKs", "actions": ["non", "carte"]}
+{"decision_point": "5sKh", "actions": ["non", "carte"]}
+{"decision_point": "5sKd", "actions": ["non", "carte"]}
+{"decision_point": "5sKc", "actions": ["non", "carte"]}
+{"decision_point": "5sQs", "actions": ["non", "carte"]}
+{"decision_point": "5sQh", "actions": ["non", "carte"]}
+{"decision_point": "5sQd", "actions": ["non", "carte"]}
+{"decision_point": "5sQc", "actions": ["non", "carte"]}
+{"decision_point": "5sJs", "actions": ["non", "carte"]}
+{"decision_point": "5sJh", "actions": ["non", "carte"]}
+{"decision_point": "5sJd", "actions": ["non", "carte"]}
+{"decision_point": "5sJc", "actions": ["non", "carte"]}
+{"decision_point": "5sTs", "actions": ["non", "carte"]}
+{"decision_point": "5sTh", "actions": ["non", "carte"]}
+{"decision_point": "5sTd", "actions": ["non", "carte"]}
+{"decision_point": "5sTc", "actions": ["non", "carte"]}
+{"decision_point": "5s9s", "actions": ["non", "carte"]}
+{"decision_point": "5s9h", "actions": ["non", "carte"]}
+{"decision_point": "5s9d", "actions": ["non", "carte"]}
+{"decision_point": "5s9c", "actions": ["non", "carte"]}
+{"decision_point": "5s8s", "actions": ["non", "carte"]}
+{"decision_point": "5s8h", "actions": ["non", "carte"]}
+{"decision_point": "5s8d", "actions": ["non", "carte"]}
+{"decision_point": "5s8c", "actions": ["non", "carte"]}
+{"decision_point": "5s7s", "actions": ["non", "carte"]}
+{"decision_point": "5s7h", "actions": ["non", "carte"]}
+{"decision_point": "5s7d", "actions": ["non", "carte"]}
+{"decision_point": "5s7c", "actions": ["non", "carte"]}
+{"decision_point": "5s6s", "actions": ["non", "carte"]}
+{"decision_point": "5s6h", "actions": ["non", "carte"]}
+{"decision_point": "5s6d", "actions": ["non", "carte"]}
+{"decision_point": "5s6c", "actions": ["non", "carte"]}
+{"decision_point": "5hKs", "actions": ["non", "carte"]}
+{"decision_point": "5hKh", "actions": ["non", "carte"]}
+{"decision_point": "5hKd", "actions": ["non", "carte"]}
+{"decision_point": "5hKc", "actions": ["non", "carte"]}
+{"decision_point": "5hQs", "actions": ["non", "carte"]}
+{"decision_point": "5hQh", "actions": ["non", "carte"]}
+{"decision_point": "5hQd", "actions": ["non", "carte"]}
+{"decision_point": "5hQc", "actions": ["non", "carte"]}
+{"decision_point": "5hJs", "actions": ["non", "carte"]}
+{"decision_point": "5hJh", "actions": ["non", "carte"]}
+{"decision_point": "5hJd", "actions": ["non", "carte"]}
+{"decision_point": "5hJc", "actions": ["non", "carte"]}
+{"decision_point": "5hTs", "actions": ["non", "carte"]}
+{"decision_point": "5hTh", "actions": ["non", "carte"]}
+{"decision_point": "5hTd", "actions": ["non", "carte"]}
+{"decision_point": "5hTc", "actions": ["non", "carte"]}
+{"decision_point": "5h9s", "actions": ["non", "carte"]}
+{"decision_point": "5h9h", "actions": ["non", "carte"]}
+{"decision_point": "5h9d", "actions": ["non", "carte"]}
+{"decision_point": "5h9c", "actions": ["non", "carte"]}
+{"decision_point": "5h8s", "actions": ["non", "carte"]}
+{"decision_point": "5h8h", "actions": ["non", "carte"]}
+{"decision_point": "5h8d", "actions": ["non", "carte"]}
+{"decision_point": "5h8c", "actions": ["non", "carte"]}
+{"decision_point": "5h7s", "actions": ["non", "carte"]}
+{"decision_point": "5h7h", "actions": ["non", "carte"]}
+{"decision_point": "5h7d", "actions": ["non", "carte"]}
+{"decision_point": "5h7c", "actions": ["non", "carte"]}
+{"decision_point": "5h6s", "actions": ["non", "carte"]}
+{"decision_point": "5h6h", "actions": ["non", "carte"]}
+{"decision_point": "5h6d", "actions": ["non", "carte"]}
+{"decision_point": "5h6c", "actions": ["non", "carte"]}
+{"decision_point": "5dKs", "actions": ["non", "carte"]}
+{"decision_point": "5dKh", "actions": ["non", "carte"]}
+{"decision_point": "5dKd", "actions": ["non", "carte"]}
+{"decision_point": "5dKc", "actions": ["non", "carte"]}
+{"decision_point": "5dQs", "actions": ["non", "carte"]}
+{"decision_point": "5dQh", "actions": ["non", "carte"]}
+{"decision_point": "5dQd", "actions": ["non", "carte"]}
+{"decision_point": "5dQc", "actions": ["non", "carte"]}
+{"decision_point": "5dJs", "actions": ["non", "carte"]}
+{"decision_point": "5dJh", "actions": ["non", "carte"]}
+{"decision_point": "5dJd", "actions": ["non", "carte"]}
+{"decision_point": "5dJc", "actions": ["non", "carte"]}
+{"decision_point": "5dTs", "actions": ["non", "carte"]}
+{"decision_point": "5dTh", "actions": ["non", "carte"]}
+{"decision_point": "5dTd", "actions": ["non", "carte"]}
+{"decision_point": "5dTc", "actions": ["non", "carte"]}
+{"decision_point": "5d9s", "actions": ["non", "carte"]}
+{"decision_point": "5d9h", "actions": ["non", "carte"]}
+{"decision_point": "5d9d", "actions": ["non", "carte"]}
+{"decision_point": "5d9c", "actions": ["non", "carte"]}
+{"decision_point": "5d8s", "actions": ["non", "carte"]}
+{"decision_point": "5d8h", "actions": ["non", "carte"]}
+{"decision_point": "5d8d", "actions": ["non", "carte"]}
+{"decision_point": "5d8c", "actions": ["non", "carte"]}
+{"decision_point": "5d7s", "actions": ["non", "carte"]}
+{"decision_point": "5d7h", "actions": ["non", "carte"]}
+{"decision_point": "5d7d", "actions": ["non", "carte"]}
+{"decision_point": "5d7c", "actions": ["non", "carte"]}
+{"decision_point": "5d6s", "actions": ["non", "carte"]}
+{"decision_point": "5d6h", "actions": ["non", "carte"]}
+{"decision_point": "5d6d", "actions": ["non", "carte"]}
+{"decision_point": "5d6c", "actions": ["non", "carte"]}
+{"decision_point": "5cKs", "actions": ["non", "carte"]}
+{"decision_point": "5cKh", "actions": ["non", "carte"]}
+{"decision_point": "5cKd", "actions": ["non", "carte"]}
+{"decision_point": "5cKc", "actions": ["non", "carte"]}
+{"decision_point": "5cQs", "actions": ["non", "carte"]}
+{"decision_point": "5cQh", "actions": ["non", "carte"]}
+{"decision_point": "5cQd", "actions": ["non", "carte"]}
+{"decision_point": "5cQc", "actions": ["non", "carte"]}
+{"decision_point": "5cJs", "actions": ["non", "carte"]}
+{"decision_point": "5cJh", "actions": ["non", "carte"]}
+{"decision_point": "5cJd", "actions": ["non", "carte"]}
+{"decision_point": "5cJc", "actions": ["non", "carte"]}
+{"decision_point": "5cTs", "actions": ["non", "carte"]}
+{"decision_point": "5cTh", "actions": ["non", "carte"]}
+{"decision_point": "5cTd", "actions": ["non", "carte"]}
+{"decision_point": "5cTc", "actions": ["non", "carte"]}
+{"decision_point": "5c9s", "actions": ["non", "carte"]}
+{"decision_point": "5c9h", "actions": ["non", "carte"]}
+{"decision_point": "5c9d", "actions": ["non", "carte"]}
+{"decision_point": "5c9c", "actions": ["non", "carte"]}
+{"decision_point": "5c8s", "actions": ["non", "carte"]}
+{"decision_point": "5c8h", "actions": ["non", "carte"]}
+{"decision_point": "5c8d", "actions": ["non", "carte"]}
+{"decision_point": "5c8c", "actions": ["non", "carte"]}
+{"decision_point": "5c7s", "actions": ["non", "carte"]}
+{"decision_point": "5c7h", "actions": ["non", "carte"]}
+{"decision_point": "5c7d", "actions": ["non", "carte"]}
+{"decision_point": "5c7c", "actions": ["non", "carte"]}
+{"decision_point": "5c6s", "actions": ["non", "carte"]}
+{"decision_point": "5c6h", "actions": ["non", "carte"]}
+{"decision_point": "5c6d", "actions": ["non", "carte"]}
+{"decision_point": "5c6c", "actions": ["non", "carte"]}
+{"decision_point": "4sKs", "actions": ["non", "carte"]}
+{"decision_point": "4sKh", "actions": ["non", "carte"]}
+{"decision_point": "4sKd", "actions": ["non", "carte"]}
+{"decision_point": "4sKc", "actions": ["non", "carte"]}
+{"decision_point": "4sQs", "actions": ["non", "carte"]}
+{"decision_point": "4sQh", "actions": ["non", "carte"]}
+{"decision_point": "4sQd", "actions": ["non", "carte"]}
+{"decision_point": "4sQc", "actions": ["non", "carte"]}
+{"decision_point": "4sJs", "actions": ["non", "carte"]}
+{"decision_point": "4sJh", "actions": ["non", "carte"]}
+{"decision_point": "4sJd", "actions": ["non", "carte"]}
+{"decision_point": "4sJc", "actions": ["non", "carte"]}
+{"decision_point": "4sTs", "actions": ["non", "carte"]}
+{"decision_point": "4sTh", "actions": ["non", "carte"]}
+{"decision_point": "4sTd", "actions": ["non", "carte"]}
+{"decision_point": "4sTc", "actions": ["non", "carte"]}
+{"decision_point": "4s9s", "actions": ["non", "carte"]}
+{"decision_point": "4s9h", "actions": ["non", "carte"]}
+{"decision_point": "4s9d", "actions": ["non", "carte"]}
+{"decision_point": "4s9c", "actions": ["non", "carte"]}
+{"decision_point": "4s8s", "actions": ["non", "carte"]}
+{"decision_point": "4s8h", "actions": ["non", "carte"]}
+{"decision_point": "4s8d", "actions": ["non", "carte"]}
+{"decision_point": "4s8c", "actions": ["non", "carte"]}
+{"decision_point": "4s7s", "actions": ["non", "carte"]}
+{"decision_point": "4s7h", "actions": ["non", "carte"]}
+{"decision_point": "4s7d", "actions": ["non", "carte"]}
+{"decision_point": "4s7c", "actions": ["non", "carte"]}
+{"decision_point": "4hKs", "actions": ["non", "carte"]}
+{"decision_point": "4hKh", "actions": ["non", "carte"]}
+{"decision_point": "4hKd", "actions": ["non", "carte"]}
+{"decision_point": "4hKc", "actions": ["non", "carte"]}
+{"decision_point": "4hQs", "actions": ["non", "carte"]}
+{"decision_point": "4hQh", "actions": ["non", "carte"]}
+{"decision_point": "4hQd", "actions": ["non", "carte"]}
+{"decision_point": "4hQc", "actions": ["non", "carte"]}
+{"decision_point": "4hJs", "actions": ["non", "carte"]}
+{"decision_point": "4hJh", "actions": ["non", "carte"]}
+{"decision_point": "4hJd", "actions": ["non", "carte"]}
+{"decision_point": "4hJc", "actions": ["non", "carte"]}
+{"decision_point": "4hTs", "actions": ["non", "carte"]}
+{"decision_point": "4hTh", "actions": ["non", "carte"]}
+{"decision_point": "4hTd", "actions": ["non", "carte"]}
+{"decision_point": "4hTc", "actions": ["non", "carte"]}
+{"decision_point": "4h9s", "actions": ["non", "carte"]}
+{"decision_point": "4h9h", "actions": ["non", "carte"]}
+{"decision_point": "4h9d", "actions": ["non", "carte"]}
+{"decision_point": "4h9c", "actions": ["non", "carte"]}
+{"decision_point": "4h8s", "actions": ["non", "carte"]}
+{"decision_point": "4h8h", "actions": ["non", "carte"]}
+{"decision_point": "4h8d", "actions": ["non", "carte"]}
+{"decision_point": "4h8c", "actions": ["non", "carte"]}
+{"decision_point": "4h7s", "actions": ["non", "carte"]}
+{"decision_point": "4h7h", "actions": ["non", "carte"]}
+{"decision_point": "4h7d", "actions": ["non", "carte"]}
+{"decision_point": "4h7c", "actions": ["non", "carte"]}
+{"decision_point": "4dKs", "actions": ["non", "carte"]}
+{"decision_point": "4dKh", "actions": ["non", "carte"]}
+{"decision_point": "4dKd", "actions": ["non", "carte"]}
+{"decision_point": "4dKc", "actions": ["non", "carte"]}
+{"decision_point": "4dQs", "actions": ["non", "carte"]}
+{"decision_point": "4dQh", "actions": ["non", "carte"]}
+{"decision_point": "4dQd", "actions": ["non", "carte"]}
+{"decision_point": "4dQc", "actions": ["non", "carte"]}
+{"decision_point": "4dJs", "actions": ["non", "carte"]}
+{"decision_point": "4dJh", "actions": ["non", "carte"]}
+{"decision_point": "4dJd", "actions": ["non", "carte"]}
+{"decision_point": "4dJc", "actions": ["non", "carte"]}
+{"decision_point": "4dTs", "actions": ["non", "carte"]}
+{"decision_point": "4dTh", "actions": ["non", "carte"]}
+{"decision_point": "4dTd", "actions": ["non", "carte"]}
+{"decision_point": "4dTc", "actions": ["non", "carte"]}
+{"decision_point": "4d9s", "actions": ["non", "carte"]}
+{"decision_point": "4d9h", "actions": ["non", "carte"]}
+{"decision_point": "4d9d", "actions": ["non", "carte"]}
+{"decision_point": "4d9c", "actions": ["non", "carte"]}
+{"decision_point": "4d8s", "actions": ["non", "carte"]}
+{"decision_point": "4d8h", "actions": ["non", "carte"]}
+{"decision_point": "4d8d", "actions": ["non", "carte"]}
+{"decision_point": "4d8c", "actions": ["non", "carte"]}
+{"decision_point": "4d7s", "actions": ["non", "carte"]}
+{"decision_point": "4d7h", "actions": ["non", "carte"]}
+{"decision_point": "4d7d", "actions": ["non", "carte"]}
+{"decision_point": "4d7c", "actions": ["non", "carte"]}
+{"decision_point": "4cKs", "actions": ["non", "carte"]}
+{"decision_point": "4cKh", "actions": ["non", "carte"]}
+{"decision_point": "4cKd", "actions": ["non", "carte"]}
+{"decision_point": "4cKc", "actions": ["non", "carte"]}
+{"decision_point": "4cQs", "actions": ["non", "carte"]}
+{"decision_point": "4cQh", "actions": ["non", "carte"]}
+{"decision_point": "4cQd", "actions": ["non", "carte"]}
+{"decision_point": "4cQc", "actions": ["non", "carte"]}
+{"decision_point": "4cJs", "actions": ["non", "carte"]}
+{"decision_point": "4cJh", "actions": ["non", "carte"]}
+{"decision_point": "4cJd", "actions": ["non", "carte"]}
+{"decision_point": "4cJc", "actions": ["non", "carte"]}
+{"decision_point": "4cTs", "actions": ["non", "carte"]}
+{"decision_point": "4cTh", "actions": ["non", "carte"]}
+{"decision_point": "4cTd", "actions": ["non", "carte"]}
+{"decision_point": "4cTc", "actions": ["non", "carte"]}
+{"decision_point": "4c9s", "actions": ["non", "carte"]}
+{"decision_point": "4c9h", "actions": ["non", "carte"]}
+{"decision_point": "4c9d", "actions": ["non", "carte"]}
+{"decision_point": "4c9c", "actions": ["non", "carte"]}
+{"decision_point": "4c8s", "actions": ["non", "carte"]}
+{"decision_point": "4c8h", "actions": ["non", "carte"]}
+{"decision_point": "4c8d", "actions": ["non", "carte"]}
+{"decision_point": "4c8c", "actions": ["non", "carte"]}
+{"decision_point": "4c7s", "actions": ["non", "carte"]}
+{"decision_point": "4c7h", "actions": ["non", "carte"]}
+{"decision_point": "4c7d", "actions": ["non", "carte"]}
+{"decision_point": "4c7c", "actions": ["non", "carte"]}
+{"decision_point": "3sKs", "actions": ["non", "carte"]}
+{"decision_point": "3sKh", "actions": ["non", "carte"]}
+{"decision_point": "3sKd", "actions": ["non", "carte"]}
+{"decision_point": "3sKc", "actions": ["non", "carte"]}
+{"decision_point": "3sQs", "actions": ["non", "carte"]}
+{"decision_point": "3sQh", "actions": ["non", "carte"]}
+{"decision_point": "3sQd", "actions": ["non", "carte"]}
+{"decision_point": "3sQc", "actions": ["non", "carte"]}
+{"decision_point": "3sJs", "actions": ["non", "carte"]}
+{"decision_point": "3sJh", "actions": ["non", "carte"]}
+{"decision_point": "3sJd", "actions": ["non", "carte"]}
+{"decision_point": "3sJc", "actions": ["non", "carte"]}
+{"decision_point": "3sTs", "actions": ["non", "carte"]}
+{"decision_point": "3sTh", "actions": ["non", "carte"]}
+{"decision_point": "3sTd", "actions": ["non", "carte"]}
+{"decision_point": "3sTc", "actions": ["non", "carte"]}
+{"decision_point": "3s9s", "actions": ["non", "carte"]}
+{"decision_point": "3s9h", "actions": ["non", "carte"]}
+{"decision_point": "3s9d", "actions": ["non", "carte"]}
+{"decision_point": "3s9c", "actions": ["non", "carte"]}
+{"decision_point": "3s8s", "actions": ["non", "carte"]}
+{"decision_point": "3s8h", "actions": ["non", "carte"]}
+{"decision_point": "3s8d", "actions": ["non", "carte"]}
+{"decision_point": "3s8c", "actions": ["non", "carte"]}
+{"decision_point": "3s4s", "actions": ["non", "carte"]}
+{"decision_point": "3s4h", "actions": ["non", "carte"]}
+{"decision_point": "3s4d", "actions": ["non", "carte"]}
+{"decision_point": "3s4c", "actions": ["non", "carte"]}
+{"decision_point": "3s3s", "actions": ["non", "carte"]}
+{"decision_point": "3hKs", "actions": ["non", "carte"]}
+{"decision_point": "3hKh", "actions": ["non", "carte"]}
+{"decision_point": "3hKd", "actions": ["non", "carte"]}
+{"decision_point": "3hKc", "actions": ["non", "carte"]}
+{"decision_point": "3hQs", "actions": ["non", "carte"]}
+{"decision_point": "3hQh", "actions": ["non", "carte"]}
+{"decision_point": "3hQd", "actions": ["non", "carte"]}
+{"decision_point": "3hQc", "actions": ["non", "carte"]}
+{"decision_point": "3hJs", "actions": ["non", "carte"]}
+{"decision_point": "3hJh", "actions": ["non", "carte"]}
+{"decision_point": "3hJd", "actions": ["non", "carte"]}
+{"decision_point": "3hJc", "actions": ["non", "carte"]}
+{"decision_point": "3hTs", "actions": ["non", "carte"]}
+{"decision_point": "3hTh", "actions": ["non", "carte"]}
+{"decision_point": "3hTd", "actions": ["non", "carte"]}
+{"decision_point": "3hTc", "actions": ["non", "carte"]}
+{"decision_point": "3h9s", "actions": ["non", "carte"]}
+{"decision_point": "3h9h", "actions": ["non", "carte"]}
+{"decision_point": "3h9d", "actions": ["non", "carte"]}
+{"decision_point": "3h9c", "actions": ["non", "carte"]}
+{"decision_point": "3h8s", "actions": ["non", "carte"]}
+{"decision_point": "3h8h", "actions": ["non", "carte"]}
+{"decision_point": "3h8d", "actions": ["non", "carte"]}
+{"decision_point": "3h8c", "actions": ["non", "carte"]}
+{"decision_point": "3h4s", "actions": ["non", "carte"]}
+{"decision_point": "3h4h", "actions": ["non", "carte"]}
+{"decision_point": "3h4d", "actions": ["non", "carte"]}
+{"decision_point": "3h4c", "actions": ["non", "carte"]}
+{"decision_point": "3h3s", "actions": ["non", "carte"]}
+{"decision_point": "3h3h", "actions": ["non", "carte"]}
+{"decision_point": "3dKs", "actions": ["non", "carte"]}
+{"decision_point": "3dKh", "actions": ["non", "carte"]}
+{"decision_point": "3dKd", "actions": ["non", "carte"]}
+{"decision_point": "3dKc", "actions": ["non", "carte"]}
+{"decision_point": "3dQs", "actions": ["non", "carte"]}
+{"decision_point": "3dQh", "actions": ["non", "carte"]}
+{"decision_point": "3dQd", "actions": ["non", "carte"]}
+{"decision_point": "3dQc", "actions": ["non", "carte"]}
+{"decision_point": "3dJs", "actions": ["non", "carte"]}
+{"decision_point": "3dJh", "actions": ["non", "carte"]}
+{"decision_point": "3dJd", "actions": ["non", "carte"]}
+{"decision_point": "3dJc", "actions": ["non", "carte"]}
+{"decision_point": "3dTs", "actions": ["non", "carte"]}
+{"decision_point": "3dTh", "actions": ["non", "carte"]}
+{"decision_point": "3dTd", "actions": ["non", "carte"]}
+{"decision_point": "3dTc", "actions": ["non", "carte"]}
+{"decision_point": "3d9s", "actions": ["non", "carte"]}
+{"decision_point": "3d9h", "actions": ["non", "carte"]}
+{"decision_point": "3d9d", "actions": ["non", "carte"]}
+{"decision_point": "3d9c", "actions": ["non", "carte"]}
+{"decision_point": "3d8s", "actions": ["non", "carte"]}
+{"decision_point": "3d8h", "actions": ["non", "carte"]}
+{"decision_point": "3d8d", "actions": ["non", "carte"]}
+{"decision_point": "3d8c", "actions": ["non", "carte"]}
+{"decision_point": "3d4s", "actions": ["non", "carte"]}
+{"decision_point": "3d4h", "actions": ["non", "carte"]}
+{"decision_point": "3d4d", "actions": ["non", "carte"]}
+{"decision_point": "3d4c", "actions": ["non", "carte"]}
+{"decision_point": "3d3s", "actions": ["non", "carte"]}
+{"decision_point": "3d3h", "actions": ["non", "carte"]}
+{"decision_point": "3d3d", "actions": ["non", "carte"]}
+{"decision_point": "3cKs", "actions": ["non", "carte"]}
+{"decision_point": "3cKh", "actions": ["non", "carte"]}
+{"decision_point": "3cKd", "actions": ["non", "carte"]}
+{"decision_point": "3cKc", "actions": ["non", "carte"]}
+{"decision_point": "3cQs", "actions": ["non", "carte"]}
+{"decision_point": "3cQh", "actions": ["non", "carte"]}
+{"decision_point": "3cQd", "actions": ["non", "carte"]}
+{"decision_point": "3cQc", "actions": ["non", "carte"]}
+{"decision_point": "3cJs", "actions": ["non", "carte"]}
+{"decision_point": "3cJh", "actions": ["non", "carte"]}
+{"decision_point": "3cJd", "actions": ["non", "carte"]}
+{"decision_point": "3cJc", "actions": ["non", "carte"]}
+{"decision_point": "3cTs", "actions": ["non", "carte"]}
+{"decision_point": "3cTh", "actions": ["non", "carte"]}
+{"decision_point": "3cTd", "actions": ["non", "carte"]}
+{"decision_point": "3cTc", "actions": ["non", "carte"]}
+{"decision_point": "3c9s", "actions": ["non", "carte"]}
+{"decision_point": "3c9h", "actions": ["non", "carte"]}
+{"decision_point": "3c9d", "actions": ["non", "carte"]}
+{"decision_point": "3c9c", "actions": ["non", "carte"]}
+{"decision_point": "3c8s", "actions": ["non", "carte"]}
+{"decision_point": "3c8h", "actions": ["non", "carte"]}
+{"decision_point": "3c8d", "actions": ["non", "carte"]}
+{"decision_point": "3c8c", "actions": ["non", "carte"]}
+{"decision_point": "3c4s", "actions": ["non", "carte"]}
+{"decision_point": "3c4h", "actions": ["non", "carte"]}
+{"decision_point": "3c4d", "actions": ["non", "carte"]}
+{"decision_point": "3c4c", "actions": ["non", "carte"]}
+{"decision_point": "3c3s", "actions": ["non", "carte"]}
+{"decision_point": "3c3h", "actions": ["non", "carte"]}
+{"decision_point": "3c3d", "actions": ["non", "carte"]}
+{"decision_point": "3c3c", "actions": ["non", "carte"]}
+{"decision_point": "2sKs", "actions": ["non", "carte"]}
+{"decision_point": "2sKh", "actions": ["non", "carte"]}
+{"decision_point": "2sKd", "actions": ["non", "carte"]}
+{"decision_point": "2sKc", "actions": ["non", "carte"]}
+{"decision_point": "2sQs", "actions": ["non", "carte"]}
+{"decision_point": "2sQh", "actions": ["non", "carte"]}
+{"decision_point": "2sQd", "actions": ["non", "carte"]}
+{"decision_point": "2sQc", "actions": ["non", "carte"]}
+{"decision_point": "2sJs", "actions": ["non", "carte"]}
+{"decision_point": "2sJh", "actions": ["non", "carte"]}
+{"decision_point": "2sJd", "actions": ["non", "carte"]}
+{"decision_point": "2sJc", "actions": ["non", "carte"]}
+{"decision_point": "2sTs", "actions": ["non", "carte"]}
+{"decision_point": "2sTh", "actions": ["non", "carte"]}
+{"decision_point": "2sTd", "actions": ["non", "carte"]}
+{"decision_point": "2sTc", "actions": ["non", "carte"]}
+{"decision_point": "2s9s", "actions": ["non", "carte"]}
+{"decision_point": "2s9h", "actions": ["non", "carte"]}
+{"decision_point": "2s9d", "actions": ["non", "carte"]}
+{"decision_point": "2s9c", "actions": ["non", "carte"]}
+{"decision_point": "2s5s", "actions": ["non", "carte"]}
+{"decision_point": "2s5h", "actions": ["non", "carte"]}
+{"decision_point": "2s5d", "actions": ["non", "carte"]}
+{"decision_point": "2s5c", "actions": ["non", "carte"]}
+{"decision_point": "2s4s", "actions": ["non", "carte"]}
+{"decision_point": "2s4h", "actions": ["non", "carte"]}
+{"decision_point": "2s4d", "actions": ["non", "carte"]}
+{"decision_point": "2s4c", "actions": ["non", "carte"]}
+{"decision_point": "2s3s", "actions": ["non", "carte"]}
+{"decision_point": "2s3h", "actions": ["non", "carte"]}
+{"decision_point": "2s3d", "actions": ["non", "carte"]}
+{"decision_point": "2s3c", "actions": ["non", "carte"]}
+{"decision_point": "2s2s", "actions": ["non", "carte"]}
+{"decision_point": "2hKs", "actions": ["non", "carte"]}
+{"decision_point": "2hKh", "actions": ["non", "carte"]}
+{"decision_point": "2hKd", "actions": ["non", "carte"]}
+{"decision_point": "2hKc", "actions": ["non", "carte"]}
+{"decision_point": "2hQs", "actions": ["non", "carte"]}
+{"decision_point": "2hQh", "actions": ["non", "carte"]}
+{"decision_point": "2hQd", "actions": ["non", "carte"]}
+{"decision_point": "2hQc", "actions": ["non", "carte"]}
+{"decision_point": "2hJs", "actions": ["non", "carte"]}
+{"decision_point": "2hJh", "actions": ["non", "carte"]}
+{"decision_point": "2hJd", "actions": ["non", "carte"]}
+{"decision_point": "2hJc", "actions": ["non", "carte"]}
+{"decision_point": "2hTs", "actions": ["non", "carte"]}
+{"decision_point": "2hTh", "actions": ["non", "carte"]}
+{"decision_point": "2hTd", "actions": ["non", "carte"]}
+{"decision_point": "2hTc", "actions": ["non", "carte"]}
+{"decision_point": "2h9s", "actions": ["non", "carte"]}
+{"decision_point": "2h9h", "actions": ["non", "carte"]}
+{"decision_point": "2h9d", "actions": ["non", "carte"]}
+{"decision_point": "2h9c", "actions": ["non", "carte"]}
+{"decision_point": "2h5s", "actions": ["non", "carte"]}
+{"decision_point": "2h5h", "actions": ["non", "carte"]}
+{"decision_point": "2h5d", "actions": ["non", "carte"]}
+{"decision_point": "2h5c", "actions": ["non", "carte"]}
+{"decision_point": "2h4s", "actions": ["non", "carte"]}
+{"decision_point": "2h4h", "actions": ["non", "carte"]}
+{"decision_point": "2h4d", "actions": ["non", "carte"]}
+{"decision_point": "2h4c", "actions": ["non", "carte"]}
+{"decision_point": "2h3s", "actions": ["non", "carte"]}
+{"decision_point": "2h3h", "actions": ["non", "carte"]}
+{"decision_point": "2h3d", "actions": ["non", "carte"]}
+{"decision_point": "2h3c", "actions": ["non", "carte"]}
+{"decision_point": "2h2s", "actions": ["non", "carte"]}
+{"decision_point": "2h2h", "actions": ["non", "carte"]}
+{"decision_point": "2dKs", "actions": ["non", "carte"]}
+{"decision_point": "2dKh", "actions": ["non", "carte"]}
+{"decision_point": "2dKd", "actions": ["non", "carte"]}
+{"decision_point": "2dKc", "actions": ["non", "carte"]}
+{"decision_point": "2dQs", "actions": ["non", "carte"]}
+{"decision_point": "2dQh", "actions": ["non", "carte"]}
+{"decision_point": "2dQd", "actions": ["non", "carte"]}
+{"decision_point": "2dQc", "actions": ["non", "carte"]}
+{"decision_point": "2dJs", "actions": ["non", "carte"]}
+{"decision_point": "2dJh", "actions": ["non", "carte"]}
+{"decision_point": "2dJd", "actions": ["non", "carte"]}
+{"decision_point": "2dJc", "actions": ["non", "carte"]}
+{"decision_point": "2dTs", "actions": ["non", "carte"]}
+{"decision_point": "2dTh", "actions": ["non", "carte"]}
+{"decision_point": "2dTd", "actions": ["non", "carte"]}
+{"decision_point": "2dTc", "actions": ["non", "carte"]}
+{"decision_point": "2d9s", "actions": ["non", "carte"]}
+{"decision_point": "2d9h", "actions": ["non", "carte"]}
+{"decision_point": "2d9d", "actions": ["non", "carte"]}
+{"decision_point": "2d9c", "actions": ["non", "carte"]}
+{"decision_point": "2d5s", "actions": ["non", "carte"]}
+{"decision_point": "2d5h", "actions": ["non", "carte"]}
+{"decision_point": "2d5d", "actions": ["non", "carte"]}
+{"decision_point": "2d5c", "actions": ["non", "carte"]}
+{"decision_point": "2d4s", "actions": ["non", "carte"]}
+{"decision_point": "2d4h", "actions": ["non", "carte"]}
+{"decision_point": "2d4d", "actions": ["non", "carte"]}
+{"decision_point": "2d4c", "actions": ["non", "carte"]}
+{"decision_point": "2d3s", "actions": ["non", "carte"]}
+{"decision_point": "2d3h", "actions": ["non", "carte"]}
+{"decision_point": "2d3d", "actions": ["non", "carte"]}
+{"decision_point": "2d3c", "actions": ["non", "carte"]}
+{"decision_point": "2d2s", "actions": ["non", "carte"]}
+{"decision_point": "2d2h", "actions": ["non", "carte"]}
+{"decision_point": "2d2d", "actions": ["non", "carte"]}
+{"decision_point": "2cKs", "actions": ["non", "carte"]}
+{"decision_point": "2cKh", "actions": ["non", "carte"]}
+{"decision_point": "2cKd", "actions": ["non", "carte"]}
+{"decision_point": "2cKc", "actions": ["non", "carte"]}
+{"decision_point": "2cQs", "actions": ["non", "carte"]}
+{"decision_point": "2cQh", "actions": ["non", "carte"]}
+{"decision_point": "2cQd", "actions": ["non", "carte"]}
+{"decision_point": "2cQc", "actions": ["non", "carte"]}
+{"decision_point": "2cJs", "actions": ["non", "carte"]}
+{"decision_point": "2cJh", "actions": ["non", "carte"]}
+{"decision_point": "2cJd", "actions": ["non", "carte"]}
+{"decision_point": "2cJc", "actions": ["non", "carte"]}
+{"decision_point": "2cTs", "actions": ["non", "carte"]}
+{"decision_point": "2cTh", "actions": ["non", "carte"]}
+{"decision_point": "2cTd", "actions": ["non", "carte"]}
+{"decision_point": "2cTc", "actions": ["non", "carte"]}
+{"decision_point": "2c9s", "actions": ["non", "carte"]}
+{"decision_point": "2c9h", "actions": ["non", "carte"]}
+{"decision_point": "2c9d", "actions": ["non", "carte"]}
+{"decision_point": "2c9c", "actions": ["non", "carte"]}
+{"decision_point": "2c5s", "actions": ["non", "carte"]}
+{"decision_point": "2c5h", "actions": ["non", "carte"]}
+{"decision_point": "2c5d", "actions": ["non", "carte"]}
+{"decision_point": "2c5c", "actions": ["non", "carte"]}
+{"decision_point": "2c4s", "actions": ["non", "carte"]}
+{"decision_point": "2c4h", "actions": ["non", "carte"]}
+{"decision_point": "2c4d", "actions": ["non", "carte"]}
+{"decision_point": "2c4c", "actions": ["non", "carte"]}
+{"decision_point": "2c3s", "actions": ["non", "carte"]}
+{"decision_point": "2c3h", "actions": ["non", "carte"]}
+{"decision_point": "2c3d", "actions": ["non", "carte"]}
+{"decision_point": "2c3c", "actions": ["non", "carte"]}
+{"decision_point": "2c2s", "actions": ["non", "carte"]}
+{"decision_point": "2c2h", "actions": ["non", "carte"]}
+{"decision_point": "2c2d", "actions": ["non", "carte"]}
+{"decision_point": "2c2c", "actions": ["non", "carte"]}
+{"decision_point": "AsKs", "actions": ["non", "carte"]}
+{"decision_point": "AsKh", "actions": ["non", "carte"]}
+{"decision_point": "AsKd", "actions": ["non", "carte"]}
+{"decision_point": "AsKc", "actions": ["non", "carte"]}
+{"decision_point": "AsQs", "actions": ["non", "carte"]}
+{"decision_point": "AsQh", "actions": ["non", "carte"]}
+{"decision_point": "AsQd", "actions": ["non", "carte"]}
+{"decision_point": "AsQc", "actions": ["non", "carte"]}
+{"decision_point": "AsJs", "actions": ["non", "carte"]}
+{"decision_point": "AsJh", "actions": ["non", "carte"]}
+{"decision_point": "AsJd", "actions": ["non", "carte"]}
+{"decision_point": "AsJc", "actions": ["non", "carte"]}
+{"decision_point": "AsTs", "actions": ["non", "carte"]}
+{"decision_point": "AsTh", "actions": ["non", "carte"]}
+{"decision_point": "AsTd", "actions": ["non", "carte"]}
+{"decision_point": "AsTc", "actions": ["non", "carte"]}
+{"decision_point": "As6s", "actions": ["non", "carte"]}
+{"decision_point": "As6h", "actions": ["non", "carte"]}
+{"decision_point": "As6d", "actions": ["non", "carte"]}
+{"decision_point": "As6c", "actions": ["non", "carte"]}
+{"decision_point": "As5s", "actions": ["non", "carte"]}
+{"decision_point": "As5h", "actions": ["non", "carte"]}
+{"decision_point": "As5d", "actions": ["non", "carte"]}
+{"decision_point": "As5c", "actions": ["non", "carte"]}
+{"decision_point": "As4s", "actions": ["non", "carte"]}
+{"decision_point": "As4h", "actions": ["non", "carte"]}
+{"decision_point": "As4d", "actions": ["non", "carte"]}
+{"decision_point": "As4c", "actions": ["non", "carte"]}
+{"decision_point": "As3s", "actions": ["non", "carte"]}
+{"decision_point": "As3h", "actions": ["non", "carte"]}
+{"decision_point": "As3d", "actions": ["non", "carte"]}
+{"decision_point": "As3c", "actions": ["non", "carte"]}
+{"decision_point": "As2s", "actions": ["non", "carte"]}
+{"decision_point": "As2h", "actions": ["non", "carte"]}
+{"decision_point": "As2d", "actions": ["non", "carte"]}
+{"decision_point": "As2c", "actions": ["non", "carte"]}
+{"decision_point": "AsAs", "actions": ["non", "carte"]}
+{"decision_point": "AhKs", "actions": ["non", "carte"]}
+{"decision_point": "AhKh", "actions": ["non", "carte"]}
+{"decision_point": "AhKd", "actions": ["non", "carte"]}
+{"decision_point": "AhKc", "actions": ["non", "carte"]}
+{"decision_point": "AhQs", "actions": ["non", "carte"]}
+{"decision_point": "AhQh", "actions": ["non", "carte"]}
+{"decision_point": "AhQd", "actions": ["non", "carte"]}
+{"decision_point": "AhQc", "actions": ["non", "carte"]}
+{"decision_point": "AhJs", "actions": ["non", "carte"]}
+{"decision_point": "AhJh", "actions": ["non", "carte"]}
+{"decision_point": "AhJd", "actions": ["non", "carte"]}
+{"decision_point": "AhJc", "actions": ["non", "carte"]}
+{"decision_point": "AhTs", "actions": ["non", "carte"]}
+{"decision_point": "AhTh", "actions": ["non", "carte"]}
+{"decision_point": "AhTd", "actions": ["non", "carte"]}
+{"decision_point": "AhTc", "actions": ["non", "carte"]}
+{"decision_point": "Ah6s", "actions": ["non", "carte"]}
+{"decision_point": "Ah6h", "actions": ["non", "carte"]}
+{"decision_point": "Ah6d", "actions": ["non", "carte"]}
+{"decision_point": "Ah6c", "actions": ["non", "carte"]}
+{"decision_point": "Ah5s", "actions": ["non", "carte"]}
+{"decision_point": "Ah5h", "actions": ["non", "carte"]}
+{"decision_point": "Ah5d", "actions": ["non", "carte"]}
+{"decision_point": "Ah5c", "actions": ["non", "carte"]}
+{"decision_point": "Ah4s", "actions": ["non", "carte"]}
+{"decision_point": "Ah4h", "actions": ["non", "carte"]}
+{"decision_point": "Ah4d", "actions": ["non", "carte"]}
+{"decision_point": "Ah4c", "actions": ["non", "carte"]}
+{"decision_point": "Ah3s", "actions": ["non", "carte"]}
+{"decision_point": "Ah3h", "actions": ["non", "carte"]}
+{"decision_point": "Ah3d", "actions": ["non", "carte"]}
+{"decision_point": "Ah3c", "actions": ["non", "carte"]}
+{"decision_point": "Ah2s", "actions": ["non", "carte"]}
+{"decision_point": "Ah2h", "actions": ["non", "carte"]}
+{"decision_point": "Ah2d", "actions": ["non", "carte"]}
+{"decision_point": "Ah2c", "actions": ["non", "carte"]}
+{"decision_point": "AhAs", "actions": ["non", "carte"]}
+{"decision_point": "AhAh", "actions": ["non", "carte"]}
+{"decision_point": "AdKs", "actions": ["non", "carte"]}
+{"decision_point": "AdKh", "actions": ["non", "carte"]}
+{"decision_point": "AdKd", "actions": ["non", "carte"]}
+{"decision_point": "AdKc", "actions": ["non", "carte"]}
+{"decision_point": "AdQs", "actions": ["non", "carte"]}
+{"decision_point": "AdQh", "actions": ["non", "carte"]}
+{"decision_point": "AdQd", "actions": ["non", "carte"]}
+{"decision_point": "AdQc", "actions": ["non", "carte"]}
+{"decision_point": "AdJs", "actions": ["non", "carte"]}
+{"decision_point": "AdJh", "actions": ["non", "carte"]}
+{"decision_point": "AdJd", "actions": ["non", "carte"]}
+{"decision_point": "AdJc", "actions": ["non", "carte"]}
+{"decision_point": "AdTs", "actions": ["non", "carte"]}
+{"decision_point": "AdTh", "actions": ["non", "carte"]}
+{"decision_point": "AdTd", "actions": ["non", "carte"]}
+{"decision_point": "AdTc", "actions": ["non", "carte"]}
+{"decision_point": "Ad6s", "actions": ["non", "carte"]}
+{"decision_point": "Ad6h", "actions": ["non", "carte"]}
+{"decision_point": "Ad6d", "actions": ["non", "carte"]}
+{"decision_point": "Ad6c", "actions": ["non", "carte"]}
+{"decision_point": "Ad5s", "actions": ["non", "carte"]}
+{"decision_point": "Ad5h", "actions": ["non", "carte"]}
+{"decision_point": "Ad5d", "actions": ["non", "carte"]}
+{"decision_point": "Ad5c", "actions": ["non", "carte"]}
+{"decision_point": "Ad4s", "actions": ["non", "carte"]}
+{"decision_point": "Ad4h", "actions": ["non", "carte"]}
+{"decision_point": "Ad4d", "actions": ["non", "carte"]}
+{"decision_point": "Ad4c", "actions": ["non", "carte"]}
+{"decision_point": "Ad3s", "actions": ["non", "carte"]}
+{"decision_point": "Ad3h", "actions": ["non", "carte"]}
+{"decision_point": "Ad3d", "actions": ["non", "carte"]}
+{"decision_point": "Ad3c", "actions": ["non", "carte"]}
+{"decision_point": "Ad2s", "actions": ["non", "carte"]}
+{"decision_point": "Ad2h", "actions": ["non", "carte"]}
+{"decision_point": "Ad2d", "actions": ["non", "carte"]}
+{"decision_point": "Ad2c", "actions": ["non", "carte"]}
+{"decision_point": "AdAs", "actions": ["non", "carte"]}
+{"decision_point": "AdAh", "actions": ["non", "carte"]}
+{"decision_point": "AdAd", "actions": ["non", "carte"]}
+{"decision_point": "AcKs", "actions": ["non", "carte"]}
+{"decision_point": "AcKh", "actions": ["non", "carte"]}
+{"decision_point": "AcKd", "actions": ["non", "carte"]}
+{"decision_point": "AcKc", "actions": ["non", "carte"]}
+{"decision_point": "AcQs", "actions": ["non", "carte"]}
+{"decision_point": "AcQh", "actions": ["non", "carte"]}
+{"decision_point": "AcQd", "actions": ["non", "carte"]}
+{"decision_point": "AcQc", "actions": ["non", "carte"]}
+{"decision_point": "AcJs", "actions": ["non", "carte"]}
+{"decision_point": "AcJh", "actions": ["non", "carte"]}
+{"decision_point": "AcJd", "actions": ["non", "carte"]}
+{"decision_point": "AcJc", "actions": ["non", "carte"]}
+{"decision_point": "AcTs", "actions": ["non", "carte"]}
+{"decision_point": "AcTh", "actions": ["non", "carte"]}
+{"decision_point": "AcTd", "actions": ["non", "carte"]}
+{"decision_point": "AcTc", "actions": ["non", "carte"]}
+{"decision_point": "Ac6s", "actions": ["non", "carte"]}
+{"decision_point": "Ac6h", "actions": ["non", "carte"]}
+{"decision_point": "Ac6d", "actions": ["non", "carte"]}
+{"decision_point": "Ac6c", "actions": ["non", "carte"]}
+{"decision_point": "Ac5s", "actions": ["non", "carte"]}
+{"decision_point": "Ac5h", "actions": ["non", "carte"]}
+{"decision_point": "Ac5d", "actions": ["non", "carte"]}
+{"decision_point": "Ac5c", "actions": ["non", "carte"]}
+{"decision_point": "Ac4s", "actions": ["non", "carte"]}
+{"decision_point": "Ac4h", "actions": ["non", "carte"]}
+{"decision_point": "Ac4d", "actions": ["non", "carte"]}
+{"decision_point": "Ac4c", "actions": ["non", "carte"]}
+{"decision_point": "Ac3s", "actions": ["non", "carte"]}
+{"decision_point": "Ac3h", "actions": ["non", "carte"]}
+{"decision_point": "Ac3d", "actions": ["non", "carte"]}
+{"decision_point": "Ac3c", "actions": ["non", "carte"]}
+{"decision_point": "Ac2s", "actions": ["non", "carte"]}
+{"decision_point": "Ac2h", "actions": ["non", "carte"]}
+{"decision_point": "Ac2d", "actions": ["non", "carte"]}
+{"decision_point": "Ac2c", "actions": ["non", "carte"]}
+{"decision_point": "AcAs", "actions": ["non", "carte"]}
+{"decision_point": "AcAh", "actions": ["non", "carte"]}
+{"decision_point": "AcAd", "actions": ["non", "carte"]}
+{"decision_point": "AcAc", "actions": ["non", "carte"]}
+{"decision_point": "7s8s|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "7s8s|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "7s8s|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "7s8s|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "7s8h|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "7s8h|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "7s8h|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "7s8h|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "7s8d|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "7s8d|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "7s8d|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "7s8d|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "7s8c|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "7s8c|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "7s8c|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "7s8c|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "7h8s|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "7h8s|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "7h8s|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "7h8s|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "7h8h|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "7h8h|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "7h8h|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "7h8h|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "7h8d|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "7h8d|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "7h8d|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "7h8d|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "7h8c|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "7h8c|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "7h8c|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "7h8c|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "7d8s|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "7d8s|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "7d8s|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "7d8s|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "7d8h|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "7d8h|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "7d8h|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "7d8h|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "7d8d|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "7d8d|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "7d8d|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "7d8d|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "7d8c|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "7d8c|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "7d8c|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "7d8c|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "7c8s|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "7c8s|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "7c8s|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "7c8s|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "7c8h|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "7c8h|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "7c8h|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "7c8h|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "7c8d|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "7c8d|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "7c8d|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "7c8d|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "7c8c|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "7c8c|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "7c8c|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "7c8c|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "6s9s|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "6s9s|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "6s9s|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "6s9s|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "6s9h|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "6s9h|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "6s9h|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "6s9h|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "6s9d|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "6s9d|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "6s9d|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "6s9d|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "6s9c|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "6s9c|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "6s9c|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "6s9c|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "6s7s|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "6s7s|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "6s7s|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "6s7s|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "6s7h|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "6s7h|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "6s7h|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "6s7h|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "6s7d|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "6s7d|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "6s7d|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "6s7d|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "6s7c|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "6s7c|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "6s7c|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "6s7c|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "6h9s|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "6h9s|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "6h9s|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "6h9s|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "6h9h|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "6h9h|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "6h9h|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "6h9h|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "6h9d|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "6h9d|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "6h9d|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "6h9d|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "6h9c|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "6h9c|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "6h9c|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "6h9c|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "6h7s|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "6h7s|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "6h7s|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "6h7s|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "6h7h|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "6h7h|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "6h7h|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "6h7h|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "6h7d|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "6h7d|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "6h7d|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "6h7d|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "6h7c|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "6h7c|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "6h7c|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "6h7c|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "6d9s|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "6d9s|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "6d9s|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "6d9s|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "6d9h|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "6d9h|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "6d9h|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "6d9h|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "6d9d|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "6d9d|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "6d9d|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "6d9d|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "6d9c|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "6d9c|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "6d9c|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "6d9c|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "6d7s|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "6d7s|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "6d7s|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "6d7s|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "6d7h|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "6d7h|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "6d7h|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "6d7h|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "6d7d|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "6d7d|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "6d7d|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "6d7d|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "6d7c|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "6d7c|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "6d7c|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "6d7c|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "6c9s|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "6c9s|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "6c9s|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "6c9s|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "6c9h|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "6c9h|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "6c9h|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "6c9h|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "6c9d|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "6c9d|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "6c9d|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "6c9d|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "6c9c|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "6c9c|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "6c9c|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "6c9c|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "6c7s|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "6c7s|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "6c7s|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "6c7s|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "6c7h|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "6c7h|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "6c7h|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "6c7h|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "6c7d|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "6c7d|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "6c7d|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "6c7d|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "6c7c|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "6c7c|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "6c7c|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "6c7c|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "5sKs|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5sKs|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5sKs|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5sKs|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5sKh|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5sKh|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5sKh|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5sKh|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5sKd|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5sKd|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5sKd|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5sKd|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5sKc|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5sKc|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5sKc|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5sKc|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5sQs|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5sQs|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5sQs|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5sQs|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5sQh|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5sQh|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5sQh|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5sQh|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5sQd|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5sQd|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5sQd|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5sQd|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5sQc|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5sQc|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5sQc|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5sQc|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5sJs|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5sJs|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5sJs|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5sJs|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5sJh|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5sJh|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5sJh|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5sJh|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5sJd|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5sJd|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5sJd|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5sJd|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5sJc|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5sJc|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5sJc|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5sJc|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5sTs|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5sTs|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5sTs|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5sTs|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5sTh|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5sTh|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5sTh|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5sTh|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5sTd|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5sTd|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5sTd|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5sTd|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5sTc|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5sTc|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5sTc|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5sTc|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5s8s|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "5s8s|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "5s8s|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "5s8s|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "5s8h|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "5s8h|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "5s8h|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "5s8h|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "5s8d|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "5s8d|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "5s8d|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "5s8d|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "5s8c|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "5s8c|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "5s8c|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "5s8c|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "5hKs|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5hKs|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5hKs|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5hKs|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5hKh|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5hKh|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5hKh|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5hKh|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5hKd|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5hKd|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5hKd|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5hKd|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5hKc|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5hKc|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5hKc|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5hKc|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5hQs|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5hQs|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5hQs|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5hQs|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5hQh|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5hQh|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5hQh|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5hQh|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5hQd|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5hQd|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5hQd|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5hQd|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5hQc|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5hQc|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5hQc|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5hQc|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5hJs|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5hJs|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5hJs|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5hJs|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5hJh|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5hJh|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5hJh|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5hJh|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5hJd|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5hJd|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5hJd|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5hJd|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5hJc|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5hJc|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5hJc|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5hJc|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5hTs|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5hTs|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5hTs|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5hTs|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5hTh|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5hTh|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5hTh|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5hTh|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5hTd|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5hTd|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5hTd|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5hTd|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5hTc|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5hTc|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5hTc|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5hTc|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5h8s|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "5h8s|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "5h8s|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "5h8s|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "5h8h|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "5h8h|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "5h8h|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "5h8h|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "5h8d|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "5h8d|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "5h8d|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "5h8d|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "5h8c|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "5h8c|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "5h8c|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "5h8c|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "5dKs|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5dKs|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5dKs|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5dKs|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5dKh|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5dKh|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5dKh|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5dKh|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5dKd|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5dKd|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5dKd|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5dKd|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5dKc|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5dKc|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5dKc|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5dKc|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5dQs|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5dQs|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5dQs|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5dQs|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5dQh|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5dQh|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5dQh|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5dQh|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5dQd|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5dQd|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5dQd|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5dQd|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5dQc|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5dQc|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5dQc|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5dQc|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5dJs|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5dJs|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5dJs|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5dJs|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5dJh|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5dJh|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5dJh|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5dJh|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5dJd|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5dJd|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5dJd|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5dJd|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5dJc|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5dJc|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5dJc|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5dJc|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5dTs|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5dTs|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5dTs|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5dTs|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5dTh|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5dTh|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5dTh|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5dTh|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5dTd|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5dTd|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5dTd|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5dTd|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5dTc|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5dTc|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5dTc|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5dTc|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5d8s|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "5d8s|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "5d8s|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "5d8s|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "5d8h|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "5d8h|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "5d8h|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "5d8h|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "5d8d|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "5d8d|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "5d8d|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "5d8d|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "5d8c|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "5d8c|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "5d8c|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "5d8c|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "5cKs|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5cKs|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5cKs|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5cKs|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5cKh|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5cKh|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5cKh|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5cKh|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5cKd|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5cKd|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5cKd|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5cKd|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5cKc|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5cKc|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5cKc|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5cKc|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5cQs|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5cQs|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5cQs|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5cQs|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5cQh|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5cQh|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5cQh|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5cQh|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5cQd|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5cQd|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5cQd|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5cQd|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5cQc|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5cQc|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5cQc|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5cQc|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5cJs|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5cJs|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5cJs|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5cJs|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5cJh|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5cJh|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5cJh|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5cJh|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5cJd|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5cJd|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5cJd|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5cJd|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5cJc|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5cJc|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5cJc|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5cJc|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5cTs|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5cTs|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5cTs|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5cTs|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5cTh|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5cTh|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5cTh|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5cTh|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5cTd|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5cTd|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5cTd|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5cTd|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5cTc|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "5cTc|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "5cTc|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "5cTc|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "5c8s|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "5c8s|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "5c8s|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "5c8s|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "5c8h|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "5c8h|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "5c8h|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "5c8h|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "5c8d|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "5c8d|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "5c8d|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "5c8d|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "5c8c|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "5c8c|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "5c8c|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "5c8c|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "4s9s|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "4s9s|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "4s9s|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "4s9s|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "4s9h|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "4s9h|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "4s9h|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "4s9h|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "4s9d|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "4s9d|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "4s9d|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "4s9d|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "4s9c|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "4s9c|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "4s9c|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "4s9c|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "4h9s|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "4h9s|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "4h9s|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "4h9s|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "4h9h|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "4h9h|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "4h9h|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "4h9h|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "4h9d|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "4h9d|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "4h9d|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "4h9d|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "4h9c|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "4h9c|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "4h9c|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "4h9c|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "4d9s|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "4d9s|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "4d9s|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "4d9s|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "4d9h|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "4d9h|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "4d9h|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "4d9h|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "4d9d|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "4d9d|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "4d9d|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "4d9d|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "4d9c|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "4d9c|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "4d9c|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "4d9c|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "4c9s|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "4c9s|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "4c9s|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "4c9s|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "4c9h|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "4c9h|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "4c9h|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "4c9h|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "4c9d|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "4c9d|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "4c9d|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "4c9d|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "4c9c|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "4c9c|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "4c9c|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "4c9c|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3sKs|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3sKs|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3sKs|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3sKs|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3sKh|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3sKh|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3sKh|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3sKh|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3sKd|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3sKd|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3sKd|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3sKd|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3sKc|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3sKc|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3sKc|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3sKc|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3sQs|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3sQs|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3sQs|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3sQs|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3sQh|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3sQh|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3sQh|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3sQh|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3sQd|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3sQd|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3sQd|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3sQd|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3sQc|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3sQc|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3sQc|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3sQc|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3sJs|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3sJs|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3sJs|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3sJs|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3sJh|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3sJh|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3sJh|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3sJh|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3sJd|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3sJd|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3sJd|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3sJd|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3sJc|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3sJc|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3sJc|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3sJc|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3sTs|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3sTs|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3sTs|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3sTs|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3sTh|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3sTh|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3sTh|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3sTh|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3sTd|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3sTd|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3sTd|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3sTd|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3sTc|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3sTc|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3sTc|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3sTc|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3hKs|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3hKs|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3hKs|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3hKs|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3hKh|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3hKh|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3hKh|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3hKh|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3hKd|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3hKd|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3hKd|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3hKd|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3hKc|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3hKc|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3hKc|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3hKc|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3hQs|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3hQs|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3hQs|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3hQs|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3hQh|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3hQh|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3hQh|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3hQh|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3hQd|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3hQd|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3hQd|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3hQd|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3hQc|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3hQc|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3hQc|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3hQc|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3hJs|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3hJs|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3hJs|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3hJs|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3hJh|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3hJh|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3hJh|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3hJh|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3hJd|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3hJd|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3hJd|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3hJd|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3hJc|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3hJc|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3hJc|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3hJc|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3hTs|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3hTs|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3hTs|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3hTs|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3hTh|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3hTh|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3hTh|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3hTh|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3hTd|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3hTd|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3hTd|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3hTd|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3hTc|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3hTc|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3hTc|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3hTc|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3dKs|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3dKs|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3dKs|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3dKs|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3dKh|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3dKh|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3dKh|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3dKh|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3dKd|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3dKd|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3dKd|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3dKd|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3dKc|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3dKc|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3dKc|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3dKc|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3dQs|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3dQs|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3dQs|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3dQs|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3dQh|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3dQh|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3dQh|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3dQh|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3dQd|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3dQd|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3dQd|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3dQd|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3dQc|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3dQc|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3dQc|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3dQc|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3dJs|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3dJs|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3dJs|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3dJs|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3dJh|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3dJh|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3dJh|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3dJh|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3dJd|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3dJd|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3dJd|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3dJd|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3dJc|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3dJc|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3dJc|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3dJc|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3dTs|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3dTs|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3dTs|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3dTs|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3dTh|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3dTh|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3dTh|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3dTh|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3dTd|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3dTd|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3dTd|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3dTd|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3dTc|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3dTc|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3dTc|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3dTc|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3cKs|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3cKs|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3cKs|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3cKs|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3cKh|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3cKh|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3cKh|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3cKh|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3cKd|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3cKd|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3cKd|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3cKd|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3cKc|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3cKc|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3cKc|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3cKc|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3cQs|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3cQs|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3cQs|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3cQs|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3cQh|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3cQh|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3cQh|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3cQh|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3cQd|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3cQd|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3cQd|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3cQd|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3cQc|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3cQc|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3cQc|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3cQc|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3cJs|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3cJs|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3cJs|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3cJs|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3cJh|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3cJh|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3cJh|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3cJh|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3cJd|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3cJd|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3cJd|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3cJd|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3cJc|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3cJc|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3cJc|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3cJc|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3cTs|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3cTs|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3cTs|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3cTs|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3cTh|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3cTh|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3cTh|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3cTh|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3cTd|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3cTd|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3cTd|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3cTd|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "3cTc|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "3cTc|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "3cTc|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "3cTc|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "2s3s|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "2s3s|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "2s3s|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "2s3s|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "2s3h|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "2s3h|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "2s3h|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "2s3h|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "2s3d|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "2s3d|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "2s3d|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "2s3d|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "2s3c|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "2s3c|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "2s3c|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "2s3c|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "2h3s|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "2h3s|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "2h3s|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "2h3s|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "2h3h|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "2h3h|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "2h3h|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "2h3h|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "2h3d|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "2h3d|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "2h3d|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "2h3d|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "2h3c|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "2h3c|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "2h3c|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "2h3c|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "2d3s|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "2d3s|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "2d3s|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "2d3s|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "2d3h|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "2d3h|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "2d3h|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "2d3h|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "2d3d|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "2d3d|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "2d3d|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "2d3d|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "2d3c|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "2d3c|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "2d3c|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "2d3c|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "2c3s|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "2c3s|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "2c3s|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "2c3s|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "2c3h|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "2c3h|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "2c3h|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "2c3h|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "2c3d|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "2c3d|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "2c3d|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "2c3d|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "2c3c|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "2c3c|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "2c3c|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "2c3c|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "As4s|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "As4s|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "As4s|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "As4s|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "As4h|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "As4h|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "As4h|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "As4h|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "As4d|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "As4d|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "As4d|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "As4d|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "As4c|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "As4c|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "As4c|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "As4c|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "As2s|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "As2s|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "As2s|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "As2s|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "As2h|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "As2h|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "As2h|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "As2h|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "As2d|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "As2d|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "As2d|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "As2d|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "As2c|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "As2c|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "As2c|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "As2c|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "Ah4s|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "Ah4s|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "Ah4s|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "Ah4s|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "Ah4h|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "Ah4h|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "Ah4h|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "Ah4h|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "Ah4d|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "Ah4d|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "Ah4d|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "Ah4d|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "Ah4c|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "Ah4c|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "Ah4c|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "Ah4c|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "Ah2s|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "Ah2s|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "Ah2s|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "Ah2s|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "Ah2h|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "Ah2h|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "Ah2h|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "Ah2h|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "Ah2d|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "Ah2d|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "Ah2d|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "Ah2d|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "Ah2c|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "Ah2c|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "Ah2c|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "Ah2c|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "Ad4s|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "Ad4s|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "Ad4s|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "Ad4s|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "Ad4h|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "Ad4h|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "Ad4h|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "Ad4h|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "Ad4d|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "Ad4d|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "Ad4d|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "Ad4d|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "Ad4c|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "Ad4c|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "Ad4c|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "Ad4c|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "Ad2s|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "Ad2s|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "Ad2s|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "Ad2s|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "Ad2h|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "Ad2h|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "Ad2h|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "Ad2h|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "Ad2d|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "Ad2d|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "Ad2d|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "Ad2d|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "Ad2c|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "Ad2c|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "Ad2c|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "Ad2c|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "Ac4s|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "Ac4s|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "Ac4s|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "Ac4s|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "Ac4h|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "Ac4h|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "Ac4h|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "Ac4h|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "Ac4d|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "Ac4d|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "Ac4d|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "Ac4d|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "Ac4c|carte 4s", "actions": ["stand", "draw"]}
+{"decision_point": "Ac4c|carte 4h", "actions": ["stand", "draw"]}
+{"decision_point": "Ac4c|carte 4d", "actions": ["stand", "draw"]}
+{"decision_point": "Ac4c|carte 4c", "actions": ["stand", "draw"]}
+{"decision_point": "Ac2s|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "Ac2s|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "Ac2s|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "Ac2s|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "Ac2h|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "Ac2h|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "Ac2h|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "Ac2h|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "Ac2d|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "Ac2d|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "Ac2d|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "Ac2d|carte 9c", "actions": ["stand", "draw"]}
+{"decision_point": "Ac2c|carte 9s", "actions": ["stand", "draw"]}
+{"decision_point": "Ac2c|carte 9h", "actions": ["stand", "draw"]}
+{"decision_point": "Ac2c|carte 9d", "actions": ["stand", "draw"]}
+{"decision_point": "Ac2c|carte 9c", "actions": ["stand", "draw"]}

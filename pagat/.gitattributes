@@ -1,0 +1,7 @@
+poker/variants/guts-ghost-lone.efg filter=lfs diff=lfs merge=lfs -text
+poker/variants/guts-ghost.efg filter=lfs diff=lfs merge=lfs -text
+poker/variants/guts-simultaneous-wimp.efg filter=lfs diff=lfs merge=lfs -text
+poker/variants/guts-simultaneous.efg filter=lfs diff=lfs merge=lfs -text
+poker/variants/guts-three-card-pass-left.jsonl filter=lfs diff=lfs merge=lfs -text
+poker/variants/guts-two-plus-one.efg filter=lfs diff=lfs merge=lfs -text
+poker/variants/guts.efg filter=lfs diff=lfs merge=lfs -text

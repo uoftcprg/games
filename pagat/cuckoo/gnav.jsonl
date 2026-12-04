@@ -1,0 +1,528 @@
+{"decision_point": "cuckoo", "actions": ["keep", "swap"]}
+{"decision_point": "cuckoo|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "knight", "actions": ["keep", "swap"]}
+{"decision_point": "knight|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "cat", "actions": ["keep", "swap"]}
+{"decision_point": "cat|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "horse", "actions": ["keep", "swap"]}
+{"decision_point": "horse|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "house", "actions": ["keep", "swap"]}
+{"decision_point": "house|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "XII", "actions": ["keep", "swap"]}
+{"decision_point": "XII|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "XI", "actions": ["keep", "swap"]}
+{"decision_point": "XI|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "X", "actions": ["keep", "swap"]}
+{"decision_point": "X|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "IX", "actions": ["keep", "swap"]}
+{"decision_point": "IX|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "VIII", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "VII", "actions": ["keep", "swap"]}
+{"decision_point": "VII|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "VI", "actions": ["keep", "swap"]}
+{"decision_point": "VI|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "V", "actions": ["keep", "swap"]}
+{"decision_point": "V|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "IV", "actions": ["keep", "swap"]}
+{"decision_point": "IV|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "III", "actions": ["keep", "swap"]}
+{"decision_point": "III|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "II", "actions": ["keep", "swap"]}
+{"decision_point": "II|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "I", "actions": ["keep", "swap"]}
+{"decision_point": "I|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "O", "actions": ["keep", "swap"]}
+{"decision_point": "O|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "pot", "actions": ["keep", "swap"]}
+{"decision_point": "pot|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "owl", "actions": ["keep", "swap"]}
+{"decision_point": "owl|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "fool", "actions": ["keep", "swap"]}
+{"decision_point": "fool|dealer knocked", "actions": ["keep", "swap"]}
+{"decision_point": "cuckoo|kept", "actions": ["keep", "swap"]}
+{"decision_point": "knight|kept", "actions": ["keep", "swap"]}
+{"decision_point": "cat|kept", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the horse, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the horse, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the horse, set aside the house, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the horse, set aside the house, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the horse, set aside the house, set aside the house, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the horse, set aside the house, set aside the house, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the horse, set aside the house, set aside the house", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the horse, set aside the house", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the horse", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the house, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the house, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the house, set aside the horse, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the house, set aside the horse, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the house, set aside the horse, set aside the house, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the house, set aside the horse, set aside the house, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the house, set aside the horse, set aside the house", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the house, set aside the horse", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the house, set aside the house, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the house, set aside the house, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the house, set aside the house, set aside the horse, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the house, set aside the house, set aside the horse, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the house, set aside the house, set aside the horse", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the house, set aside the house", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on, set aside the house", "actions": ["keep", "swap"]}
+{"decision_point": "horse|passed on", "actions": ["keep", "swap"]}
+{"decision_point": "horse|kept", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the horse, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the horse, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the horse, set aside the horse, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the horse, set aside the horse, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the horse, set aside the horse, set aside the house, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the horse, set aside the horse, set aside the house, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the horse, set aside the horse, set aside the house", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the horse, set aside the horse", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the horse, set aside the house, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the horse, set aside the house, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the horse, set aside the house, set aside the horse, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the horse, set aside the house, set aside the horse, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the horse, set aside the house, set aside the horse", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the horse, set aside the house", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the horse", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the house, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the house, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the house, set aside the horse, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the house, set aside the horse, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the house, set aside the horse, set aside the horse, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the house, set aside the horse, set aside the horse, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the house, set aside the horse, set aside the horse", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the house, set aside the horse", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on, set aside the house", "actions": ["keep", "swap"]}
+{"decision_point": "house|passed on", "actions": ["keep", "swap"]}
+{"decision_point": "house|kept", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received cuckoo", "actions": ["keep", "swap"]}
+{"decision_point": "XII|kept", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received cuckoo", "actions": ["keep", "swap"]}
+{"decision_point": "XI|kept", "actions": ["keep", "swap"]}
+{"decision_point": "X|received cuckoo", "actions": ["keep", "swap"]}
+{"decision_point": "X|kept", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received cuckoo", "actions": ["keep", "swap"]}
+{"decision_point": "IX|kept", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received cuckoo", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|kept", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received cuckoo", "actions": ["keep", "swap"]}
+{"decision_point": "VII|kept", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received cuckoo", "actions": ["keep", "swap"]}
+{"decision_point": "VI|kept", "actions": ["keep", "swap"]}
+{"decision_point": "V|received cuckoo", "actions": ["keep", "swap"]}
+{"decision_point": "V|kept", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received cuckoo", "actions": ["keep", "swap"]}
+{"decision_point": "IV|kept", "actions": ["keep", "swap"]}
+{"decision_point": "III|received cuckoo", "actions": ["keep", "swap"]}
+{"decision_point": "III|kept", "actions": ["keep", "swap"]}
+{"decision_point": "II|received cuckoo", "actions": ["keep", "swap"]}
+{"decision_point": "II|kept", "actions": ["keep", "swap"]}
+{"decision_point": "I|received cuckoo", "actions": ["keep", "swap"]}
+{"decision_point": "I|kept", "actions": ["keep", "swap"]}
+{"decision_point": "O|received cuckoo", "actions": ["keep", "swap"]}
+{"decision_point": "O|kept", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received cuckoo", "actions": ["keep", "swap"]}
+{"decision_point": "pot|kept", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received cuckoo", "actions": ["keep", "swap"]}
+{"decision_point": "owl|kept", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received cuckoo", "actions": ["keep", "swap"]}
+{"decision_point": "fool|kept", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received knight", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received knight", "actions": ["keep", "swap"]}
+{"decision_point": "X|received knight", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received knight", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received knight", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received knight", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received knight", "actions": ["keep", "swap"]}
+{"decision_point": "V|received knight", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received knight", "actions": ["keep", "swap"]}
+{"decision_point": "III|received knight", "actions": ["keep", "swap"]}
+{"decision_point": "II|received knight", "actions": ["keep", "swap"]}
+{"decision_point": "I|received knight", "actions": ["keep", "swap"]}
+{"decision_point": "O|received knight", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received knight", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received knight", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received knight", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received cat", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received cat", "actions": ["keep", "swap"]}
+{"decision_point": "X|received cat", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received cat", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received cat", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received cat", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received cat", "actions": ["keep", "swap"]}
+{"decision_point": "V|received cat", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received cat", "actions": ["keep", "swap"]}
+{"decision_point": "III|received cat", "actions": ["keep", "swap"]}
+{"decision_point": "II|received cat", "actions": ["keep", "swap"]}
+{"decision_point": "I|received cat", "actions": ["keep", "swap"]}
+{"decision_point": "O|received cat", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received cat", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received cat", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received cat", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received horse", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received horse", "actions": ["keep", "swap"]}
+{"decision_point": "X|received horse", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received horse", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received horse", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received horse", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received horse", "actions": ["keep", "swap"]}
+{"decision_point": "V|received horse", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received horse", "actions": ["keep", "swap"]}
+{"decision_point": "III|received horse", "actions": ["keep", "swap"]}
+{"decision_point": "II|received horse", "actions": ["keep", "swap"]}
+{"decision_point": "I|received horse", "actions": ["keep", "swap"]}
+{"decision_point": "O|received horse", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received horse", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received horse", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received horse", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received house", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received house", "actions": ["keep", "swap"]}
+{"decision_point": "X|received house", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received house", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received house", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received house", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received house", "actions": ["keep", "swap"]}
+{"decision_point": "V|received house", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received house", "actions": ["keep", "swap"]}
+{"decision_point": "III|received house", "actions": ["keep", "swap"]}
+{"decision_point": "II|received house", "actions": ["keep", "swap"]}
+{"decision_point": "I|received house", "actions": ["keep", "swap"]}
+{"decision_point": "O|received house", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received house", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received house", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received house", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received XII", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received XII", "actions": ["keep", "swap"]}
+{"decision_point": "X|received XII", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received XII", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received XII", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received XII", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received XII", "actions": ["keep", "swap"]}
+{"decision_point": "V|received XII", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received XII", "actions": ["keep", "swap"]}
+{"decision_point": "III|received XII", "actions": ["keep", "swap"]}
+{"decision_point": "II|received XII", "actions": ["keep", "swap"]}
+{"decision_point": "I|received XII", "actions": ["keep", "swap"]}
+{"decision_point": "O|received XII", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received XII", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received XII", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received XII", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received XI", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received XI", "actions": ["keep", "swap"]}
+{"decision_point": "X|received XI", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received XI", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received XI", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received XI", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received XI", "actions": ["keep", "swap"]}
+{"decision_point": "V|received XI", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received XI", "actions": ["keep", "swap"]}
+{"decision_point": "III|received XI", "actions": ["keep", "swap"]}
+{"decision_point": "II|received XI", "actions": ["keep", "swap"]}
+{"decision_point": "I|received XI", "actions": ["keep", "swap"]}
+{"decision_point": "O|received XI", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received XI", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received XI", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received XI", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received X", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received X", "actions": ["keep", "swap"]}
+{"decision_point": "X|received X", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received X", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received X", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received X", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received X", "actions": ["keep", "swap"]}
+{"decision_point": "V|received X", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received X", "actions": ["keep", "swap"]}
+{"decision_point": "III|received X", "actions": ["keep", "swap"]}
+{"decision_point": "II|received X", "actions": ["keep", "swap"]}
+{"decision_point": "I|received X", "actions": ["keep", "swap"]}
+{"decision_point": "O|received X", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received X", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received X", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received X", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received IX", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received IX", "actions": ["keep", "swap"]}
+{"decision_point": "X|received IX", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received IX", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received IX", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received IX", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received IX", "actions": ["keep", "swap"]}
+{"decision_point": "V|received IX", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received IX", "actions": ["keep", "swap"]}
+{"decision_point": "III|received IX", "actions": ["keep", "swap"]}
+{"decision_point": "II|received IX", "actions": ["keep", "swap"]}
+{"decision_point": "I|received IX", "actions": ["keep", "swap"]}
+{"decision_point": "O|received IX", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received IX", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received IX", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received IX", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received VIII", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received VIII", "actions": ["keep", "swap"]}
+{"decision_point": "X|received VIII", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received VIII", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received VIII", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received VIII", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received VIII", "actions": ["keep", "swap"]}
+{"decision_point": "V|received VIII", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received VIII", "actions": ["keep", "swap"]}
+{"decision_point": "III|received VIII", "actions": ["keep", "swap"]}
+{"decision_point": "II|received VIII", "actions": ["keep", "swap"]}
+{"decision_point": "I|received VIII", "actions": ["keep", "swap"]}
+{"decision_point": "O|received VIII", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received VIII", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received VIII", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received VIII", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received VII", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received VII", "actions": ["keep", "swap"]}
+{"decision_point": "X|received VII", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received VII", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received VII", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received VII", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received VII", "actions": ["keep", "swap"]}
+{"decision_point": "V|received VII", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received VII", "actions": ["keep", "swap"]}
+{"decision_point": "III|received VII", "actions": ["keep", "swap"]}
+{"decision_point": "II|received VII", "actions": ["keep", "swap"]}
+{"decision_point": "I|received VII", "actions": ["keep", "swap"]}
+{"decision_point": "O|received VII", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received VII", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received VII", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received VII", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received VI", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received VI", "actions": ["keep", "swap"]}
+{"decision_point": "X|received VI", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received VI", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received VI", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received VI", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received VI", "actions": ["keep", "swap"]}
+{"decision_point": "V|received VI", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received VI", "actions": ["keep", "swap"]}
+{"decision_point": "III|received VI", "actions": ["keep", "swap"]}
+{"decision_point": "II|received VI", "actions": ["keep", "swap"]}
+{"decision_point": "I|received VI", "actions": ["keep", "swap"]}
+{"decision_point": "O|received VI", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received VI", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received VI", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received VI", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received V", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received V", "actions": ["keep", "swap"]}
+{"decision_point": "X|received V", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received V", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received V", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received V", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received V", "actions": ["keep", "swap"]}
+{"decision_point": "V|received V", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received V", "actions": ["keep", "swap"]}
+{"decision_point": "III|received V", "actions": ["keep", "swap"]}
+{"decision_point": "II|received V", "actions": ["keep", "swap"]}
+{"decision_point": "I|received V", "actions": ["keep", "swap"]}
+{"decision_point": "O|received V", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received V", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received V", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received V", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received IV", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received IV", "actions": ["keep", "swap"]}
+{"decision_point": "X|received IV", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received IV", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received IV", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received IV", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received IV", "actions": ["keep", "swap"]}
+{"decision_point": "V|received IV", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received IV", "actions": ["keep", "swap"]}
+{"decision_point": "III|received IV", "actions": ["keep", "swap"]}
+{"decision_point": "II|received IV", "actions": ["keep", "swap"]}
+{"decision_point": "I|received IV", "actions": ["keep", "swap"]}
+{"decision_point": "O|received IV", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received IV", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received IV", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received IV", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received III", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received III", "actions": ["keep", "swap"]}
+{"decision_point": "X|received III", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received III", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received III", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received III", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received III", "actions": ["keep", "swap"]}
+{"decision_point": "V|received III", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received III", "actions": ["keep", "swap"]}
+{"decision_point": "III|received III", "actions": ["keep", "swap"]}
+{"decision_point": "II|received III", "actions": ["keep", "swap"]}
+{"decision_point": "I|received III", "actions": ["keep", "swap"]}
+{"decision_point": "O|received III", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received III", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received III", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received III", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received II", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received II", "actions": ["keep", "swap"]}
+{"decision_point": "X|received II", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received II", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received II", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received II", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received II", "actions": ["keep", "swap"]}
+{"decision_point": "V|received II", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received II", "actions": ["keep", "swap"]}
+{"decision_point": "III|received II", "actions": ["keep", "swap"]}
+{"decision_point": "II|received II", "actions": ["keep", "swap"]}
+{"decision_point": "I|received II", "actions": ["keep", "swap"]}
+{"decision_point": "O|received II", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received II", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received II", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received II", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received I", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received I", "actions": ["keep", "swap"]}
+{"decision_point": "X|received I", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received I", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received I", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received I", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received I", "actions": ["keep", "swap"]}
+{"decision_point": "V|received I", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received I", "actions": ["keep", "swap"]}
+{"decision_point": "III|received I", "actions": ["keep", "swap"]}
+{"decision_point": "II|received I", "actions": ["keep", "swap"]}
+{"decision_point": "I|received I", "actions": ["keep", "swap"]}
+{"decision_point": "O|received I", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received I", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received I", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received I", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received O", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received O", "actions": ["keep", "swap"]}
+{"decision_point": "X|received O", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received O", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received O", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received O", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received O", "actions": ["keep", "swap"]}
+{"decision_point": "V|received O", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received O", "actions": ["keep", "swap"]}
+{"decision_point": "III|received O", "actions": ["keep", "swap"]}
+{"decision_point": "II|received O", "actions": ["keep", "swap"]}
+{"decision_point": "I|received O", "actions": ["keep", "swap"]}
+{"decision_point": "O|received O", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received O", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received O", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received O", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received pot", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received pot", "actions": ["keep", "swap"]}
+{"decision_point": "X|received pot", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received pot", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received pot", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received pot", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received pot", "actions": ["keep", "swap"]}
+{"decision_point": "V|received pot", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received pot", "actions": ["keep", "swap"]}
+{"decision_point": "III|received pot", "actions": ["keep", "swap"]}
+{"decision_point": "II|received pot", "actions": ["keep", "swap"]}
+{"decision_point": "I|received pot", "actions": ["keep", "swap"]}
+{"decision_point": "O|received pot", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received pot", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received pot", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received pot", "actions": ["keep", "swap"]}
+{"decision_point": "XII|received owl", "actions": ["keep", "swap"]}
+{"decision_point": "XI|received owl", "actions": ["keep", "swap"]}
+{"decision_point": "X|received owl", "actions": ["keep", "swap"]}
+{"decision_point": "IX|received owl", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|received owl", "actions": ["keep", "swap"]}
+{"decision_point": "VII|received owl", "actions": ["keep", "swap"]}
+{"decision_point": "VI|received owl", "actions": ["keep", "swap"]}
+{"decision_point": "V|received owl", "actions": ["keep", "swap"]}
+{"decision_point": "IV|received owl", "actions": ["keep", "swap"]}
+{"decision_point": "III|received owl", "actions": ["keep", "swap"]}
+{"decision_point": "II|received owl", "actions": ["keep", "swap"]}
+{"decision_point": "I|received owl", "actions": ["keep", "swap"]}
+{"decision_point": "O|received owl", "actions": ["keep", "swap"]}
+{"decision_point": "pot|received owl", "actions": ["keep", "swap"]}
+{"decision_point": "owl|received owl", "actions": ["keep", "swap"]}
+{"decision_point": "fool|received owl", "actions": ["keep", "swap"]}
+{"decision_point": "cuckoo|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "knight|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "cat|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the horse, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the horse, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the horse, set aside the house, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the horse, set aside the house, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the horse, set aside the house, set aside the house, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the horse, set aside the house, set aside the house, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the horse, set aside the house, set aside the house", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the horse, set aside the house", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the horse", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the house, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the house, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the house, set aside the horse, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the house, set aside the horse, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the house, set aside the horse, set aside the house, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the house, set aside the horse, set aside the house, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the house, set aside the horse, set aside the house", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the house, set aside the horse", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the house, set aside the house, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the house, set aside the house, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the house, set aside the house, set aside the horse, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the house, set aside the house, set aside the horse, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the house, set aside the house, set aside the horse", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the house, set aside the house", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on, set aside the house", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, passed on", "actions": ["keep", "swap"]}
+{"decision_point": "horse|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the horse, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the horse, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the horse, set aside the horse, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the horse, set aside the horse, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the horse, set aside the horse, set aside the house, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the horse, set aside the horse, set aside the house, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the horse, set aside the horse, set aside the house", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the horse, set aside the horse", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the horse, set aside the house, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the horse, set aside the house, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the horse, set aside the house, set aside the horse, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the horse, set aside the house, set aside the horse, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the horse, set aside the house, set aside the horse", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the horse, set aside the house", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the horse", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the house, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the house, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the house, set aside the horse, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the house, set aside the horse, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the house, set aside the horse, set aside the horse, eldest drew the knight", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the house, set aside the horse, set aside the horse, eldest drew the cat", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the house, set aside the horse, set aside the horse", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the house, set aside the horse", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on, set aside the house", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, passed on", "actions": ["keep", "swap"]}
+{"decision_point": "house|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "XII|eldest knocked, received fool", "actions": ["keep", "swap"]}
+{"decision_point": "XII|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "XI|eldest knocked, received fool", "actions": ["keep", "swap"]}
+{"decision_point": "XI|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "X|eldest knocked, received fool", "actions": ["keep", "swap"]}
+{"decision_point": "X|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "IX|eldest knocked, received fool", "actions": ["keep", "swap"]}
+{"decision_point": "IX|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|eldest knocked, received fool", "actions": ["keep", "swap"]}
+{"decision_point": "VIII|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "VII|eldest knocked, received fool", "actions": ["keep", "swap"]}
+{"decision_point": "VII|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "VI|eldest knocked, received fool", "actions": ["keep", "swap"]}
+{"decision_point": "VI|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "V|eldest knocked, received fool", "actions": ["keep", "swap"]}
+{"decision_point": "V|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "IV|eldest knocked, received fool", "actions": ["keep", "swap"]}
+{"decision_point": "IV|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "III|eldest knocked, received fool", "actions": ["keep", "swap"]}
+{"decision_point": "III|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "II|eldest knocked, received fool", "actions": ["keep", "swap"]}
+{"decision_point": "II|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "I|eldest knocked, received fool", "actions": ["keep", "swap"]}
+{"decision_point": "I|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "O|eldest knocked, received fool", "actions": ["keep", "swap"]}
+{"decision_point": "O|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "pot|eldest knocked, received fool", "actions": ["keep", "swap"]}
+{"decision_point": "pot|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "owl|eldest knocked, received fool", "actions": ["keep", "swap"]}
+{"decision_point": "owl|eldest knocked, kept", "actions": ["keep", "swap"]}
+{"decision_point": "fool|eldest knocked, received fool", "actions": ["keep", "swap"]}
+{"decision_point": "fool|eldest knocked, kept", "actions": ["keep", "swap"]}

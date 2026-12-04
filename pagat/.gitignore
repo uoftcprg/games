@@ -1,0 +1,10 @@
+domino/misc/poker.efg
+domino/partition/doublehand.efg
+domino/partition/paigow.efg
+poker/variants/guts-three-card-ghost-lone.efg
+poker/variants/guts-three-card-ghost.efg
+poker/variants/guts-three-card-pass-left.efg
+poker/variants/guts-three-card-simultaneous-wimp.efg
+poker/variants/guts-three-card-simultaneous.efg
+poker/variants/guts-three-card.efg
+poker/variants/guts-two-plus-one-redeclare.efg

@@ -1,0 +1,387 @@
+{"decision_point": "Cucù", "actions": ["sto bene", "passo"]}
+{"decision_point": "Cucù|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "Bum", "actions": ["sto bene", "passo"]}
+{"decision_point": "Bum|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "Salta", "actions": ["sto bene", "passo"]}
+{"decision_point": "Salta|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "Gnaf", "actions": ["sto bene", "passo"]}
+{"decision_point": "Gnaf|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "Taverna", "actions": ["sto bene", "passo"]}
+{"decision_point": "Taverna|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "X", "actions": ["sto bene", "passo"]}
+{"decision_point": "X|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "VIIII", "actions": ["sto bene", "passo"]}
+{"decision_point": "VIIII|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "VIII", "actions": ["sto bene", "passo"]}
+{"decision_point": "VIII|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "VII", "actions": ["sto bene", "passo"]}
+{"decision_point": "VII|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "VI", "actions": ["sto bene", "passo"]}
+{"decision_point": "VI|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "V", "actions": ["sto bene", "passo"]}
+{"decision_point": "V|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "IIII", "actions": ["sto bene", "passo"]}
+{"decision_point": "IIII|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "III", "actions": ["sto bene", "passo"]}
+{"decision_point": "III|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "II", "actions": ["sto bene", "passo"]}
+{"decision_point": "II|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "I", "actions": ["sto bene", "passo"]}
+{"decision_point": "I|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "Nulla", "actions": ["sto bene", "passo"]}
+{"decision_point": "Nulla|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "Secchia", "actions": ["sto bene", "passo"]}
+{"decision_point": "Secchia|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "Mascherone", "actions": ["sto bene", "passo"]}
+{"decision_point": "Mascherone|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "Leone", "actions": ["sto bene", "passo"]}
+{"decision_point": "Leone|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "Matto", "actions": ["sto bene", "passo"]}
+{"decision_point": "Matto|fermatevi aliquanto", "actions": ["keep", "pagherai se null?"]}
+{"decision_point": "Cucù|arrested", "actions": ["keep", "exchange"]}
+{"decision_point": "Bum|arrested", "actions": ["keep", "exchange"]}
+{"decision_point": "Salta|jumped", "actions": ["keep", "exchange"]}
+{"decision_point": "Gnaf|arrested", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|pagherai se null?", "actions": ["agree", "refuse"]}
+{"decision_point": "Taverna|refused, received Cucù", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|agreed", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|guest kept", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for Cucù", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for Cucù", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for Cucù", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for Cucù", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for Cucù", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for Cucù", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for Cucù", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for Cucù", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for Cucù", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for Cucù", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for Cucù", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for Cucù", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for Cucù", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for Cucù", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for Cucù", "actions": ["keep", "exchange"]}
+{"decision_point": "Cucù|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "Bum|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "Salta|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "Gnaf|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "X|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "V|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "III|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "II|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "I|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|kept", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received Bum", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for Bum", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for Bum", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for Bum", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for Bum", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for Bum", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for Bum", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for Bum", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for Bum", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for Bum", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for Bum", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for Bum", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for Bum", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for Bum", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for Bum", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for Bum", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received Salta", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for Salta", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for Salta", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for Salta", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for Salta", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for Salta", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for Salta", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for Salta", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for Salta", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for Salta", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for Salta", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for Salta", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for Salta", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for Salta", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for Salta", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for Salta", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received Gnaf", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for Gnaf", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for Gnaf", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for Gnaf", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for Gnaf", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for Gnaf", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for Gnaf", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for Gnaf", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for Gnaf", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for Gnaf", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for Gnaf", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for Gnaf", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for Gnaf", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for Gnaf", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for Gnaf", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for Gnaf", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received Taverna", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for Taverna", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for Taverna", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for Taverna", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for Taverna", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for Taverna", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for Taverna", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for Taverna", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for Taverna", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for Taverna", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for Taverna", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for Taverna", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for Taverna", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for Taverna", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for Taverna", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for Taverna", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received X", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for X", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for X", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for X", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for X", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for X", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for X", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for X", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for X", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for X", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for X", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for X", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for X", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for X", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for X", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for X", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received VIIII", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for VIIII", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for VIIII", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for VIIII", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for VIIII", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for VIIII", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for VIIII", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for VIIII", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for VIIII", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for VIIII", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for VIIII", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for VIIII", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for VIIII", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for VIIII", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for VIIII", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for VIIII", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received VIII", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for VIII", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for VIII", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for VIII", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for VIII", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for VIII", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for VIII", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for VIII", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for VIII", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for VIII", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for VIII", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for VIII", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for VIII", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for VIII", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for VIII", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for VIII", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received VII", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for VII", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for VII", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for VII", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for VII", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for VII", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for VII", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for VII", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for VII", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for VII", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for VII", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for VII", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for VII", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for VII", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for VII", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for VII", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received VI", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for VI", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for VI", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for VI", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for VI", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for VI", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for VI", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for VI", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for VI", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for VI", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for VI", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for VI", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for VI", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for VI", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for VI", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for VI", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received V", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for V", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for V", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for V", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for V", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for V", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for V", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for V", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for V", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for V", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for V", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for V", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for V", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for V", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for V", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for V", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received IIII", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for IIII", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for IIII", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for IIII", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for IIII", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for IIII", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for IIII", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for IIII", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for IIII", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for IIII", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for IIII", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for IIII", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for IIII", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for IIII", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for IIII", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for IIII", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received III", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for III", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for III", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for III", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for III", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for III", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for III", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for III", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for III", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for III", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for III", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for III", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for III", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for III", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for III", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for III", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received II", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for II", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for II", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for II", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for II", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for II", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for II", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for II", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for II", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for II", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for II", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for II", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for II", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for II", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for II", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for II", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received I", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for I", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for I", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for I", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for I", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for I", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for I", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for I", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for I", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for I", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for I", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for I", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for I", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for I", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for I", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for I", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received Nulla", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for Nulla", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for Nulla", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for Nulla", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for Nulla", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for Nulla", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for Nulla", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for Nulla", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for Nulla", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for Nulla", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for Nulla", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for Nulla", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for Nulla", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for Nulla", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for Nulla", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for Nulla", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received Secchia", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for Secchia", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for Secchia", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for Secchia", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for Secchia", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for Secchia", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for Secchia", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for Secchia", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for Secchia", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for Secchia", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for Secchia", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for Secchia", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for Secchia", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for Secchia", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for Secchia", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for Secchia", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received Mascherone", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for Mascherone", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for Mascherone", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for Mascherone", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for Mascherone", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for Mascherone", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for Mascherone", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for Mascherone", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for Mascherone", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for Mascherone", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for Mascherone", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for Mascherone", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for Mascherone", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for Mascherone", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for Mascherone", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for Mascherone", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received Leone", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for Leone", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for Leone", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for Leone", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for Leone", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for Leone", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for Leone", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for Leone", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for Leone", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for Leone", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for Leone", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for Leone", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for Leone", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for Leone", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for Leone", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for Leone", "actions": ["keep", "exchange"]}
+{"decision_point": "Taverna|refused, received Matto", "actions": ["keep", "exchange"]}
+{"decision_point": "X|exchanged for Matto", "actions": ["keep", "exchange"]}
+{"decision_point": "VIIII|exchanged for Matto", "actions": ["keep", "exchange"]}
+{"decision_point": "VIII|exchanged for Matto", "actions": ["keep", "exchange"]}
+{"decision_point": "VII|exchanged for Matto", "actions": ["keep", "exchange"]}
+{"decision_point": "VI|exchanged for Matto", "actions": ["keep", "exchange"]}
+{"decision_point": "V|exchanged for Matto", "actions": ["keep", "exchange"]}
+{"decision_point": "IIII|exchanged for Matto", "actions": ["keep", "exchange"]}
+{"decision_point": "III|exchanged for Matto", "actions": ["keep", "exchange"]}
+{"decision_point": "II|exchanged for Matto", "actions": ["keep", "exchange"]}
+{"decision_point": "I|exchanged for Matto", "actions": ["keep", "exchange"]}
+{"decision_point": "Nulla|exchanged for Matto", "actions": ["keep", "exchange"]}
+{"decision_point": "Secchia|exchanged for Matto", "actions": ["keep", "exchange"]}
+{"decision_point": "Mascherone|exchanged for Matto", "actions": ["keep", "exchange"]}
+{"decision_point": "Leone|exchanged for Matto", "actions": ["keep", "exchange"]}
+{"decision_point": "Matto|exchanged for Matto", "actions": ["keep", "exchange"]}

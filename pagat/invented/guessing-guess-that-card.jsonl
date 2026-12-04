@@ -1,0 +1,520 @@
+{"decision_point": "Ah|", "actions": ["check", "bet"]}
+{"decision_point": "Ah|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ah|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Ah|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ah|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ad|", "actions": ["check", "bet"]}
+{"decision_point": "Ad|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ad|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Ad|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ad|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ac|", "actions": ["check", "bet"]}
+{"decision_point": "Ac|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ac|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Ac|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ac|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ks|", "actions": ["check", "bet"]}
+{"decision_point": "Ks|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ks|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Ks|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ks|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Kh|", "actions": ["check", "bet"]}
+{"decision_point": "Kh|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Kh|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Kh|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Kh|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Kd|", "actions": ["check", "bet"]}
+{"decision_point": "Kd|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Kd|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Kd|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Kd|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Kc|", "actions": ["check", "bet"]}
+{"decision_point": "Kc|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Kc|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Kc|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Kc|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qs|", "actions": ["check", "bet"]}
+{"decision_point": "Qs|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qs|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Qs|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qs|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qh|", "actions": ["check", "bet"]}
+{"decision_point": "Qh|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qh|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Qh|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qh|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qd|", "actions": ["check", "bet"]}
+{"decision_point": "Qd|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qd|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Qd|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qd|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qc|", "actions": ["check", "bet"]}
+{"decision_point": "Qc|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qc|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Qc|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qc|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Js|", "actions": ["check", "bet"]}
+{"decision_point": "Js|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Js|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Js|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Js|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Jh|", "actions": ["check", "bet"]}
+{"decision_point": "Jh|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Jh|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Jh|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Jh|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Jd|", "actions": ["check", "bet"]}
+{"decision_point": "Jd|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Jd|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Jd|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Jd|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Jc|", "actions": ["check", "bet"]}
+{"decision_point": "Jc|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Jc|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Jc|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Jc|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ts|", "actions": ["check", "bet"]}
+{"decision_point": "Ts|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ts|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Ts|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ts|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Th|", "actions": ["check", "bet"]}
+{"decision_point": "Th|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Th|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Th|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Th|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Td|", "actions": ["check", "bet"]}
+{"decision_point": "Td|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Td|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Td|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Td|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Tc|", "actions": ["check", "bet"]}
+{"decision_point": "Tc|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Tc|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "Tc|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Tc|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9s|", "actions": ["check", "bet"]}
+{"decision_point": "9s|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9s|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "9s|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9s|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9h|", "actions": ["check", "bet"]}
+{"decision_point": "9h|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9h|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "9h|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9h|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9d|", "actions": ["check", "bet"]}
+{"decision_point": "9d|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9d|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "9d|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9d|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9c|", "actions": ["check", "bet"]}
+{"decision_point": "9c|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9c|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "9c|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9c|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8s|", "actions": ["check", "bet"]}
+{"decision_point": "8s|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8s|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "8s|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8s|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8h|", "actions": ["check", "bet"]}
+{"decision_point": "8h|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8h|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "8h|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8h|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8d|", "actions": ["check", "bet"]}
+{"decision_point": "8d|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8d|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "8d|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8d|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8c|", "actions": ["check", "bet"]}
+{"decision_point": "8c|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8c|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "8c|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8c|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7s|", "actions": ["check", "bet"]}
+{"decision_point": "7s|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7s|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "7s|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7s|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7h|", "actions": ["check", "bet"]}
+{"decision_point": "7h|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7h|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "7h|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7h|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7d|", "actions": ["check", "bet"]}
+{"decision_point": "7d|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7d|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "7d|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7d|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7c|", "actions": ["check", "bet"]}
+{"decision_point": "7c|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7c|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "7c|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7c|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6s|", "actions": ["check", "bet"]}
+{"decision_point": "6s|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6s|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "6s|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6s|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6h|", "actions": ["check", "bet"]}
+{"decision_point": "6h|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6h|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "6h|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6h|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6d|", "actions": ["check", "bet"]}
+{"decision_point": "6d|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6d|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "6d|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6d|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6c|", "actions": ["check", "bet"]}
+{"decision_point": "6c|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6c|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "6c|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6c|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5s|", "actions": ["check", "bet"]}
+{"decision_point": "5s|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5s|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "5s|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5s|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5h|", "actions": ["check", "bet"]}
+{"decision_point": "5h|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5h|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "5h|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5h|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5d|", "actions": ["check", "bet"]}
+{"decision_point": "5d|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5d|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "5d|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5d|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5c|", "actions": ["check", "bet"]}
+{"decision_point": "5c|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5c|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "5c|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5c|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4s|", "actions": ["check", "bet"]}
+{"decision_point": "4s|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4s|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "4s|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4s|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4h|", "actions": ["check", "bet"]}
+{"decision_point": "4h|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4h|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "4h|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4h|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4d|", "actions": ["check", "bet"]}
+{"decision_point": "4d|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4d|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "4d|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4d|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4c|", "actions": ["check", "bet"]}
+{"decision_point": "4c|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4c|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "4c|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4c|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3s|", "actions": ["check", "bet"]}
+{"decision_point": "3s|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3s|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "3s|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3s|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3h|", "actions": ["check", "bet"]}
+{"decision_point": "3h|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3h|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "3h|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3h|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3d|", "actions": ["check", "bet"]}
+{"decision_point": "3d|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3d|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "3d|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3d|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3c|", "actions": ["check", "bet"]}
+{"decision_point": "3c|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3c|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "3c|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3c|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2s|", "actions": ["check", "bet"]}
+{"decision_point": "2s|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2s|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "2s|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2s|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2h|", "actions": ["check", "bet"]}
+{"decision_point": "2h|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2h|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "2h|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2h|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2d|", "actions": ["check", "bet"]}
+{"decision_point": "2d|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2d|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "2d|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2d|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2c|", "actions": ["check", "bet"]}
+{"decision_point": "2c|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2c|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "2c|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2c|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "As|", "actions": ["check", "bet"]}
+{"decision_point": "As|rr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "As|rrrr", "actions": ["fold", "call"]}
+{"decision_point": "As|cr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "As|crrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ad|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ad|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ad|c", "actions": ["check", "bet"]}
+{"decision_point": "Ad|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ad|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "Ac|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ac|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ac|c", "actions": ["check", "bet"]}
+{"decision_point": "Ac|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ac|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "Ks|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ks|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ks|c", "actions": ["check", "bet"]}
+{"decision_point": "Ks|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ks|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "Kh|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Kh|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Kh|c", "actions": ["check", "bet"]}
+{"decision_point": "Kh|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Kh|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "Kd|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Kd|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Kd|c", "actions": ["check", "bet"]}
+{"decision_point": "Kd|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Kd|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "Kc|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Kc|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Kc|c", "actions": ["check", "bet"]}
+{"decision_point": "Kc|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Kc|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "Qs|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qs|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qs|c", "actions": ["check", "bet"]}
+{"decision_point": "Qs|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qs|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "Qh|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qh|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qh|c", "actions": ["check", "bet"]}
+{"decision_point": "Qh|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qh|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "Qd|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qd|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qd|c", "actions": ["check", "bet"]}
+{"decision_point": "Qd|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qd|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "Qc|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qc|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qc|c", "actions": ["check", "bet"]}
+{"decision_point": "Qc|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Qc|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "Js|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Js|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Js|c", "actions": ["check", "bet"]}
+{"decision_point": "Js|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Js|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "Jh|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Jh|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Jh|c", "actions": ["check", "bet"]}
+{"decision_point": "Jh|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Jh|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "Jd|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Jd|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Jd|c", "actions": ["check", "bet"]}
+{"decision_point": "Jd|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Jd|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "Jc|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Jc|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Jc|c", "actions": ["check", "bet"]}
+{"decision_point": "Jc|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Jc|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "Ts|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ts|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ts|c", "actions": ["check", "bet"]}
+{"decision_point": "Ts|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ts|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "Th|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Th|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Th|c", "actions": ["check", "bet"]}
+{"decision_point": "Th|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Th|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "Td|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Td|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Td|c", "actions": ["check", "bet"]}
+{"decision_point": "Td|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Td|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "Tc|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Tc|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Tc|c", "actions": ["check", "bet"]}
+{"decision_point": "Tc|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Tc|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "9s|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9s|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9s|c", "actions": ["check", "bet"]}
+{"decision_point": "9s|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9s|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "9h|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9h|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9h|c", "actions": ["check", "bet"]}
+{"decision_point": "9h|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9h|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "9d|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9d|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9d|c", "actions": ["check", "bet"]}
+{"decision_point": "9d|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9d|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "9c|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9c|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9c|c", "actions": ["check", "bet"]}
+{"decision_point": "9c|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "9c|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "8s|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8s|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8s|c", "actions": ["check", "bet"]}
+{"decision_point": "8s|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8s|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "8h|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8h|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8h|c", "actions": ["check", "bet"]}
+{"decision_point": "8h|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8h|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "8d|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8d|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8d|c", "actions": ["check", "bet"]}
+{"decision_point": "8d|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8d|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "8c|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8c|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8c|c", "actions": ["check", "bet"]}
+{"decision_point": "8c|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "8c|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "7s|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7s|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7s|c", "actions": ["check", "bet"]}
+{"decision_point": "7s|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7s|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "7h|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7h|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7h|c", "actions": ["check", "bet"]}
+{"decision_point": "7h|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7h|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "7d|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7d|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7d|c", "actions": ["check", "bet"]}
+{"decision_point": "7d|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7d|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "7c|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7c|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7c|c", "actions": ["check", "bet"]}
+{"decision_point": "7c|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "7c|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "6s|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6s|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6s|c", "actions": ["check", "bet"]}
+{"decision_point": "6s|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6s|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "6h|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6h|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6h|c", "actions": ["check", "bet"]}
+{"decision_point": "6h|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6h|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "6d|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6d|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6d|c", "actions": ["check", "bet"]}
+{"decision_point": "6d|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6d|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "6c|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6c|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6c|c", "actions": ["check", "bet"]}
+{"decision_point": "6c|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "6c|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "5s|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5s|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5s|c", "actions": ["check", "bet"]}
+{"decision_point": "5s|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5s|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "5h|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5h|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5h|c", "actions": ["check", "bet"]}
+{"decision_point": "5h|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5h|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "5d|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5d|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5d|c", "actions": ["check", "bet"]}
+{"decision_point": "5d|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5d|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "5c|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5c|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5c|c", "actions": ["check", "bet"]}
+{"decision_point": "5c|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "5c|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "4s|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4s|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4s|c", "actions": ["check", "bet"]}
+{"decision_point": "4s|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4s|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "4h|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4h|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4h|c", "actions": ["check", "bet"]}
+{"decision_point": "4h|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4h|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "4d|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4d|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4d|c", "actions": ["check", "bet"]}
+{"decision_point": "4d|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4d|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "4c|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4c|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4c|c", "actions": ["check", "bet"]}
+{"decision_point": "4c|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "4c|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "3s|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3s|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3s|c", "actions": ["check", "bet"]}
+{"decision_point": "3s|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3s|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "3h|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3h|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3h|c", "actions": ["check", "bet"]}
+{"decision_point": "3h|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3h|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "3d|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3d|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3d|c", "actions": ["check", "bet"]}
+{"decision_point": "3d|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3d|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "3c|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3c|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3c|c", "actions": ["check", "bet"]}
+{"decision_point": "3c|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "3c|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "2s|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2s|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2s|c", "actions": ["check", "bet"]}
+{"decision_point": "2s|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2s|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "2h|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2h|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2h|c", "actions": ["check", "bet"]}
+{"decision_point": "2h|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2h|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "2d|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2d|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2d|c", "actions": ["check", "bet"]}
+{"decision_point": "2d|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2d|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "2c|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2c|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2c|c", "actions": ["check", "bet"]}
+{"decision_point": "2c|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "2c|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "Ah|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ah|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ah|c", "actions": ["check", "bet"]}
+{"decision_point": "Ah|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "Ah|crrrr", "actions": ["fold", "call"]}
+{"decision_point": "As|r", "actions": ["fold", "call", "raise"]}
+{"decision_point": "As|rrr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "As|c", "actions": ["check", "bet"]}
+{"decision_point": "As|crr", "actions": ["fold", "call", "raise"]}
+{"decision_point": "As|crrrr", "actions": ["fold", "call"]}
